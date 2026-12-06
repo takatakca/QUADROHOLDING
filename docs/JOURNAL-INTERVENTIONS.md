@@ -209,3 +209,15 @@ Chaque intervention est notée ici AVANT, PENDANT et APRÈS, avec signature, pou
 [Suivi public de cette reprise](../suivi/REPRISE-TPS-TVQ-2026-12-05.md).
 
 — Signé : Taktak, 2026-12-05, heure de Montréal.
+
+
+---
+
+## 2026-12-05 22:49 EST — AVANT : reprise QUADROHOLDING (nouvelle conversation)
+
+- Reprise demandée par le propriétaire dans une nouvelle conversation : relire le dépôt (README, issues, commits) et les notes Drive, repartir du dernier état vérifié et pousser le travail restant jusqu'au bout.
+- Dernier état vérifié relu : lot documentaire TPS/TVQ terminé (22 h 31), issue nº 7 ouverte sans sa mise à jour de clôture, décision de visibilité du dépôt public toujours en attente, accès authentifié au portail fiscal non disponible.
+- Périmètre de cette passe : contrôles LIVE (lots Drive en cours, sources comptables connectées, portail), complément privé du dossier de réponse fiscale prioritaire, fichiers standard de reprise du dépôt, clôture documentaire de l'issue nº 7.
+- Règles appliquées : aucun achat; aucun envoi externe sans le oui de Matt par item; LIVE seulement; aucune donnée fiscale, personnelle, financière, adresse, référence ou lien privé dans ce dépôt public.
+
+— Signé : Taktak, 2026-12-05, heure de Montréal.
