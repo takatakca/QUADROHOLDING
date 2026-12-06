@@ -37,6 +37,6 @@ Une fiche par institution, mise à jour à chaque reprise :
 
 ## Reprise du dossier « Inscriptions TPS TVQ »
 
-[Suivi public de reprise — 5 décembre 2026, signé Taktak](suivi/REPRISE-TPS-TVQ-2026-12-05.md) : rapprochement des preuves privées récentes, prévention des doublons, préparation en cours et accès LIVE authentifié restant à obtenir. Ce suivi ne remplace pas une vérification courante du portail.
+[Suivi public de reprise — 5 décembre 2026, signé Taktak](suivi/REPRISE-TPS-TVQ-2026-12-05.md) : rapprochement des preuves privées récentes, prévention des doublons et lot documentaire vérifié; dossier fiscal ouvert, accès LIVE authentifié et preuves complémentaires restant à obtenir. Ce suivi ne remplace pas une vérification courante du portail.
 
 Dernière mise à jour : 5 décembre 2026 — Taktak (reprise documentaire et correction du statut historique de transmission REQ).
