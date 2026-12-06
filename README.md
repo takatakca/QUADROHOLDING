@@ -35,4 +35,8 @@ Une fiche par institution, mise à jour à chaque reprise :
 
 [Compte rendu complet de session — version publique, signé Codex](REQ-session-2026-11-03-Codex.md) : changements saisis, 71 noms ajoutés et 20 suppressions préparées, exclusions, salariés, vérifications et points ouverts. **Transmission annuelle REQ confirmée dans le compte rendu actualisé et la preuve archivée en privé; l'acceptation finale des noms doit être vérifiée séparément.** Le compte rendu privé et les coordonnées restent dans Google Drive. Le plan REQ initial est historique.
 
-Dernière mise à jour : 5 décembre 2026 — Taktak (correction du statut de transmission REQ d'après le compte rendu actualisé).
+## Reprise du dossier « Inscriptions TPS TVQ »
+
+[Suivi public de reprise — 5 décembre 2026, signé Taktak](suivi/REPRISE-TPS-TVQ-2026-12-05.md) : rapprochement des preuves privées récentes, prévention des doublons, préparation en cours et accès LIVE authentifié restant à obtenir. Ce suivi ne remplace pas une vérification courante du portail.
+
+Dernière mise à jour : 5 décembre 2026 — Taktak (reprise documentaire et correction du statut historique de transmission REQ).
