@@ -1,8 +1,9 @@
 # Reprise du dossier « Inscriptions TPS TVQ »
 
-Date : 5 décembre 2026, 22 h 25 EST — Montréal  
+Création : 5 décembre 2026, 22 h 25 EST — Montréal  
+Mise à jour : 5 décembre 2026, 22 h 31 EST — Montréal  
 Signature : Taktak  
-Statut : rapprochement documentaire et préparation en cours; contrôle LIVE authentifié restant à effectuer.
+Statut : lot documentaire de cette passe terminé; dossier fiscal ouvert, contrôle LIVE et complétude des preuves restant à établir.
 
 ## Source de reprise
 
@@ -16,7 +17,7 @@ Deux inscriptions de restaurants restent sans preuve finale dans les pièces rap
 
 Des versions complètes de lettres administratives ont été retrouvées derrière des captures ou extraits partiels. Elles sont conservées et analysées dans le dossier privé; aucune pièce, référence de compte, adresse, somme ou URL privée n'est publiée ici.
 
-Un **dossier fiscal privé prioritaire** nécessite la préparation d'une réponse à partir d'une correspondance complète désormais retrouvée. Les renseignements demandés et l'échéance applicable sont consignés dans le suivi privé. La préparation est en cours; aucune réponse n'a été transmise.
+Un **dossier fiscal privé prioritaire** nécessite la préparation d'une réponse à partir d'une correspondance complète désormais retrouvée. Les renseignements demandés et l'échéance applicable sont consignés dans le suivi privé. Un projet de réponse est préparé, explicitement marqué **à compléter et non transmis**. Les renseignements et pièces manquants doivent être obtenus avant de présenter une transmission concrète à Matt.
 
 La distinction documentée entre les renseignements à afficher sur les factures et le compte utilisé pour les déclarations est conservée dans le dossier privé. Aucune configuration de caisse n'a été modifiée dans cette reprise.
 
@@ -26,13 +27,21 @@ La page d'authentification clicSÉQUR est accessible. Aucune session authentifi�
 
 L'erreur d'inscription SM_0404 mentionnée dans les notes du 3 novembre est **historique**. Elle ne doit pas être présentée comme une panne actuelle.
 
+## Lot documentaire vérifié
+
+Le rapport de reprise, le projet de réponse et le registre de contrôle ont été sauvegardés en privé puis relus; le contenu sauvegardé correspond à celui préparé. Les accès privés des copies de lettres complètes ont été vérifiés. Une seconde revue n'a relevé aucun écart matériel.
+
+Les dates d'effet d'une division ne doivent pas être assimilées sans preuve à la date d'inscription de l'entreprise. Les réserves et les pièces encore manquantes sont conservées dans le dossier privé.
+
+Cette vérification termine le lot documentaire de la présente passe. Elle ne confirme ni la complétude de tous les dossiers ni l'état actuel du portail et ne clôture aucune démarche fiscale.
+
 ## Suite de travail
 
-- Terminer et vérifier le dossier privé de préparation et ses pièces.
+- Compléter les renseignements et preuves manquants dans le dossier privé.
 - Relire le suivi et la correspondance du portail dans une session authentifiée.
 - Vérifier les démarches restantes et leurs preuves avant de préparer une nouvelle inscription.
 - Présenter à Matt chaque transmission concrète pour son accord par item.
-- Compléter le journal APRÈS seulement lorsque les livrables et le résultat de cette passe auront été vérifiés.
+- Consigner les résultats de chaque nouvelle vérification; l'entrée APRÈS du présent lot documentaire est ajoutée au [journal des interventions](../docs/JOURNAL-INTERVENTIONS.md).
 
 Aucun achat, paiement, envoi gouvernemental, nouvelle inscription ou réinscription effectué dans cette reprise. Le dossier reste ouvert.
 
