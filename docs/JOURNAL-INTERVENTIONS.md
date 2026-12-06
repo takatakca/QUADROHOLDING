@@ -193,3 +193,19 @@ Chaque intervention est notée ici AVANT, PENDANT et APRÈS, avec signature, pou
 - Aucune nouvelle demande transmise ni inscription créée dans cette reprise.
 
 — Signé : Taktak, 2026-12-05, heure de Montréal.
+
+
+---
+
+## 2026-12-05 22:31 EST — APRÈS : lot documentaire de reprise terminé, dossier fiscal toujours ouvert
+
+- Le rapport de reprise, le projet de réponse explicitement marqué à compléter et non transmis, ainsi que le registre de contrôle ont été enregistrés en privé. Leur relecture après sauvegarde correspond au contenu préparé; une seconde revue n'a relevé aucun écart matériel.
+- Des copies de lettres complètes sont conservées avec leurs accès privés vérifiés. Les dates d'effet, dates d'inscription et preuves disponibles restent distinguées; aucune date propre à une division n'est étendue automatiquement à toute l'entreprise.
+- Le lot documentaire de cette passe est terminé. La vérification LIVE du dossier et la complétude des preuves restent à établir; il ne s'agit pas d'une clôture fiscale ni d'une confirmation générale des inscriptions.
+- Blocage actuel : la page clicSÉQUR est accessible, mais aucune session authentifiée utilisable pour le dossier d'entreprise n'est disponible. L'authentification autorisée reste nécessaire pour poursuivre la consultation du suivi et de la correspondance. Aucune panne actuelle n'est déduite de l'erreur historique du service.
+- Prochaine action : obtenir l'accès authentifié, compléter les pièces et renseignements manquants, puis présenter chaque transmission concrète à Matt pour accord par item.
+- Aucun achat, paiement, envoi gouvernemental, nouvelle inscription ou réinscription effectué. Aucune pièce, donnée fiscale, référence de dossier, adresse, somme ou URL privée ajoutée à ce journal.
+
+[Suivi public de cette reprise](../suivi/REPRISE-TPS-TVQ-2026-12-05.md).
+
+— Signé : Taktak, 2026-12-05, heure de Montréal.
