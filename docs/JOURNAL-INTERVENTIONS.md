@@ -171,3 +171,25 @@ Chaque intervention est notée ici AVANT, PENDANT et APRÈS, avec signature, pou
 - Aucune donnée, aucun envoi, aucun paiement.
 
 — Signé : Finance (Claude Sonnet 5.5), 2026-10-31
+
+
+---
+
+## 2026-12-05 22:15 EST — AVANT : reprise du dossier « Inscriptions TPS TVQ »
+
+- Reprise demandée par le propriétaire : relire les notes et les preuves privées les plus récentes, puis poursuivre depuis le dernier état vérifié sans recréer les démarches déjà accomplies.
+- Cette entrée de coordination ne contient aucune pièce, référence de dossier, donnée fiscale ou financière ni lien vers les documents privés.
+- Aucune transmission fiscale, nouvelle inscription ni aucun paiement effectué dans cette reprise. Toute transmission externe demeure soumise à l'accord de Matt pour l'item concerné.
+
+— Signé : Taktak, 2026-12-05, heure de Montréal.
+
+---
+
+## 2026-12-05 22:15 EST — PENDANT : rapprochement de la documentation récente et de l'historique GitHub
+
+- Des preuves documentaires privées plus récentes que le suivi historique GitHub ont été retrouvées dans le travail de reprise; elles doivent guider la mise à jour du dossier et éviter les doublons.
+- Le rapprochement documentaire est en cours. Une nouvelle vérification LIVE du portail n'a pas encore été effectuée dans cette reprise; aucun état courant du portail n'est présumé.
+- Les notes historiques sont conservées. Les vérifications, pièces manquantes, blocages et prochaines actions sont suivis en privé; seule la coordination non confidentielle figure ici.
+- Aucune nouvelle demande transmise ni inscription créée dans cette reprise.
+
+— Signé : Taktak, 2026-12-05, heure de Montréal.
