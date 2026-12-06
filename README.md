@@ -33,6 +33,6 @@ Une fiche par institution, mise à jour à chaque reprise :
 
 ## Session REQ du 3 novembre 2026
 
-[Compte rendu complet de session — version publique, signé Codex](REQ-session-2026-11-03-Codex.md) : changements saisis, 71 noms ajoutés et 20 suppressions préparées, exclusions, salariés, vérifications et points ouverts. **Dépôt au registre non confirmé.** Le compte rendu privé et les coordonnées restent dans Google Drive. Le plan REQ initial est historique.
+[Compte rendu complet de session — version publique, signé Codex](REQ-session-2026-11-03-Codex.md) : changements saisis, 71 noms ajoutés et 20 suppressions préparées, exclusions, salariés, vérifications et points ouverts. **Transmission annuelle REQ confirmée dans le compte rendu actualisé et la preuve archivée en privé; l'acceptation finale des noms doit être vérifiée séparément.** Le compte rendu privé et les coordonnées restent dans Google Drive. Le plan REQ initial est historique.
 
-Dernière mise à jour : 3 novembre 2026 — Codex.
+Dernière mise à jour : 5 décembre 2026 — Taktak (correction du statut de transmission REQ d'après le compte rendu actualisé).
