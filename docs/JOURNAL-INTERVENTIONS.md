@@ -264,3 +264,23 @@ PENDANT : date proposée explicite = échéance initiale + 31 jours calendaires 
 Benchmark nouveau : TaxCycle/TaxFolder, solution comparable de préparation fiscale et collecte documentaire, pas concurrent commercial de la pizzeria. Documentation publique consultée : https://www.taxcycle.com/products/taxfolder/ et https://www.taxcycle.com/resources/help-topics/taxfolder/taxfolder-clients-and-engagements/managing-engagements-in-taxfolder/ . Portail de collecte, dossiers par mandat, états d'approbation, accès par rôle et traçabilité des signatures documentés. Recommandation : registre privé par compte/période, état de chaque pièce et approbation séparée, journal de preuve. Aucune capacité spécifique de régularisation TPS/TVQ ou inscription de divisions démontrée; aucun achat ni essai. Directives sites hors périmètre administratif, non certifiées.
 APRÈS : proposition seulement, aucune transmission, aucun accès fiscal, paiement, formulaire ou signature. Drive non synchronisé. Dossier non finalisé, courriel de clôture non envoyé. Prochaine action dépend des originaux privés et de l'autorisation déjà en attente.
 — Taktak
+
+
+## 2026-12-07 — 08 h EST — file de collecte conditionnelle et contrôle d'échéance
+
+AVANT : suivi officiel et journal au commit précédent relus. Bordereau et benchmark conservés. Drive bloqué, aucune nouvelle sollicitation.
+
+PENDANT : échéance initiale du 11 décembre 2026 maintenue; date proposée du 11 janvier 2027 = 31 jours calendaires supplémentaires. Proposition uniquement, confirmation écrite nécessaire, autorisation en attente non redemandée. File de collecte préparée sans contact :
+1. Exploitant/bailleur : A03/A07, ouverture, numérotation et droit d'occupation.
+2. Comptabilité/fournisseurs/banque : A04/A05/A06, registres exhaustifs, relevés, cinq achats et cinq ventes, preuves de règlement et d'encaissement.
+3. Municipalité : A08, certificat applicable.
+4. Courtier/assureur : A10, police et avenants.
+5. Fournisseurs de services : A11, factures.
+6. Exploitant/autorité alimentaire : A12/A13, permis applicable et justification de l'activité sans alcool.
+7. Représentant habilité : A14, explications documentées.
+
+À réception autorisée, conserver original privé, provenance, date de réception, période, titulaire, établissement, empreinte et statut; vérifier doublons, lisibilité, attribution et rapprochement. États distincts : attendu, reçu, contrôlé, validé, approuvé, transmis, accepté. Ne pas publier les originaux ni leurs références privées. A09 déjà préparée selon suivi, sans certification d'exploitation. Aucun nouveau justificatif obtenu. Directives sites conservées hors périmètre fiscal, non certifiées.
+
+APRÈS : aucune source contactée, aucune demande d'accès ou d'autorisation renouvelée, aucun clicSÉQUR, formulaire, paiement, signature ou transmission. Drive non synchronisé. Sujet de clôture actualisé selon dernière instruction : TERMINÉ — TPS TVQ, non envoyé. Dossier non finalisé; reprise utile seulement sur nouvelles pièces autorisées ou décision déjà attendue.
+
+— Taktak
