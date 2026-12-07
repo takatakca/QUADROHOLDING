@@ -242,3 +242,10 @@ PENDANT : formulations préparatoires, sans données privées, à intégrer au p
 APRÈS : trois formulations internes préparées, aucune nouvelle pièce originale validée. Projet privé non modifié; synchronisation Drive bloquée. Échéance prioritaire inchangée, aucune prolongation confirmée. Si les pièces restent indisponibles, préparer en privé une demande de précision ou de délai pour accord spécifique du représentant, sans présumer son acceptation ni l'envoyer. Aucun clicSÉQUR, formulaire, paiement, signature ou courriel. Aucun nouveau crédit fiscal ni solde courant certifié; BMBD et communications restent ouverts. Ne pas répéter les lectures publiques sans nouvelle source. Dossier non finalisé.
 
 — Taktak
+
+
+## 2026-12-07 06:43 EST — préparation de report, dossier fiscal prioritaire
+
+AVANT : suivi officiel, journal et benchmark du 6 décembre relus. Drive exclu, aucune sollicitation. PENDANT : brouillon générique de demande de prolongation préparé : « Nous préparons les documents nécessaires pour répondre à votre demande. Certaines pièces bancaires, comptables et administratives doivent encore être réunies et rapprochées. Nous sollicitons une prolongation de 30 jours à compter de l'échéance initiale et vous prions de confirmer par écrit la nouvelle échéance et les modalités sécurisées de transmission. » Durée proposée par l'assistant, non approuvée. Le texte final, référence privée, destinataire et canal restent à valider par le représentant habilité. Aucun report présumé; échéance initiale maintenue. Les originaux A03/A05/A07/A08/A10/A11/A12/A13/A14 ne sont pas nouvellement obtenus. Le benchmark Ownr déjà documenté le 6 décembre a été relu : appliquer la séparation préparé/approuvé/transmis/accepté et les rappels d'échéance; aucune nouvelle vérification externe du concurrent. APRÈS : brouillon non envoyé, dossier fiscal non finalisé, Drive non synchronisé, aucune connexion clicSÉQUR, formulaire, paiement, signature ou courriel de clôture. Prochaine action : validation privée du brouillon et collecte des originaux dans un périmètre autorisé; ne pas répéter les recherches publiques sans nouvelle source.
+
+— Taktak
