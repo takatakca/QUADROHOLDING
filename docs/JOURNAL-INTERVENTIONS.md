@@ -284,3 +284,27 @@ PENDANT : échéance initiale du 11 décembre 2026 maintenue; date proposée du 
 APRÈS : aucune source contactée, aucune demande d'accès ou d'autorisation renouvelée, aucun clicSÉQUR, formulaire, paiement, signature ou transmission. Drive non synchronisé. Sujet de clôture actualisé selon dernière instruction : TERMINÉ — TPS TVQ, non envoyé. Dossier non finalisé; reprise utile seulement sur nouvelles pièces autorisées ou décision déjà attendue.
 
 — Taktak
+
+
+## 2026-12-07 08:14 EST — grille de réception et dossier conditionnel de transmission
+
+AVANT : suivi officiel et journal relus, dernier lot de collecte conservé. Drive non sollicité, synchronisation bloquée. Échéance initiale du 11 décembre maintenue; report au 11 janvier proposé uniquement, non signé, non transmis, non accordé. Autorisation en attente, non redemandée.
+
+PENDANT : grille de réception préparée (aucune case validée sur nouvelle preuve) :
+| Lot | Pièces attendues | Contrôles de validité |
+|---|---|---|
+| A03/A07 | Date d'ouverture physique, preuve de numérotation, bail complet signé ou droit d'occupation, annexes et avenants | Titulaire, adresse, dates d'effet, signatures existantes, cohérence activité/occupation |
+| A04/A05/A06 | Inventaire bancaire, relevés exhaustifs, registres achats et ventes, cinq factures d'achat et cinq de vente les plus élevées, preuves individuelles de règlement et encaissement | Titulaire, période, facture, taxes, montants, rapprochement bancaire, classement sur population complète, doublons |
+| A08 | Certificat d'occupation et conditions | Autorité, titulaire ou lien juridique, adresse, usage, validité |
+| A10 | Police responsabilité civile, avenants, confirmation de couverture pertinente | Assuré, site, activité, période, exclusions |
+| A11 | Factures électricité, gaz si applicable, téléphone et services pertinents, affectation au local | Titulaire, adresse de service, période, lien exploitation |
+| A12/A13 | Permis alimentaire applicable, annexes, justification documentée sans alcool | Titulaire, lieu, activité, validité, cohérence réelle |
+| A14 | Explications factuelles par pièce indisponible, preuves, bordereau final, validation représentant | Exactitude, pièces réellement jointes, autorisation séparée |
+
+Ordre de réception : 1) préserver original privé et provenance/date/empreinte; 2) vérifier intégralité, lisibilité et doublons; 3) établir titulaire, période et site; 4) contrôler validité et cohérence croisée; 5) rapprocher registres/factures/paiements et classer les cinq plus élevés seulement après exhaustivité; 6) documenter écarts et pièces indisponibles; 7) relire lettre originale et réponse, vérifier bordereau et canal; 8) soumettre le dossier à validation interne uniquement lorsque autorisé, sans transmission automatique.
+
+Manquants bloquants : A03 ouverture/adresse; A04 relevés exhaustifs (pièce historique conservée); A05 cinq achats/règlements; A06 cinq ventes/encaissements (pièce historique conservée); A07 occupation; A08 certificat; A10 assurance; A11 services; A12 permis; A13 justification de non-application à valider; A14 motifs documentés. A09 préparée antérieurement, pas une preuve d'exploitation. Ne pas confondre les neuf annexes prioritaires non validées avec la totalité des contrôles bancaires et commerciaux encore ouverts. La réponse finale dépend des originaux privés, des faits qu'ils établissent, du rapprochement et de la décision d'autorisation déjà attendue. Le report dépend en outre d'une confirmation de l'autorité après transmission autorisée. Soldes, CTI/RTI, BMBD et communications restent ouverts.
+
+APRÈS : dossier de contrôle prêt pour réception, pas dossier fiscal complet prêt à envoyer. Aucun original nouveau, contact, accès clicSÉQUR, formulaire, paiement, signature ou transmission. Drive non synchronisé. Directives sites FR/EN/ES, inscription/rabais, aide mobile et Loi 25 hors périmètre de ce dépôt administratif, non testées ni certifiées. Courriel TERMINÉ — TPS TVQ non envoyé. Dossier non finalisé.
+
+— Taktak
