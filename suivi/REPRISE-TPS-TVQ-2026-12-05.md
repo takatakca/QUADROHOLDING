@@ -60,3 +60,27 @@ Notes de reprise et projet privé relus. Deux pièces historiques bancaires/comm
 Directive : ne pas réessayer Drive dans cette passe (autorisation indisponible), ne pas solliciter de connexion clicSÉQUR. Les notes privées antérieurement lues restent la référence, sans nouvelle validation. Priorité : réponse documentaire à l'échéance consignée en privé; compléter les preuves et obtenir l'accord spécifique avant tout envoi. Ensuite rapprocher par compte et période les avis, déclarations, paiements et crédits; distinguer solde historique, solde courant, intérêts et CTI/RTI justifiés. Ne pas additionner les avis successifs d'un même solde ni présumer un remboursement. Identifier les déclarations manquantes et les pièces justificatives avant tout calcul définitif. Conserver les 34 couples historiques sans redépôt; vérifier les deux dossiers BMBD avant toute nouvelle demande. Les communications manquantes et les preuves d'activité demeurent ouvertes. Aucun formulaire, paiement, signature, authentification ou envoi effectué. Plan de travail documenté, validation fiscale non acquise. Journal Drive à synchroniser lorsque l'autorisation sera disponible; aucune nouvelle demande dans cette passe. Courriel de finalisation non envoyé car conditions non satisfaites.
 
 — Taktak
+
+
+## 7 décembre 2026 — bordereau opérationnel de collecte (GitHub seul)
+
+AVANT : suivi, journal et compte rendu historique relus. Drive bloqué par autorisation, aucune sollicitation. Ce bordereau générique ne publie ni pièces ni références privées; les fournisseurs de preuves sont proposés, non contactés.
+
+| Lot | Original à obtenir ou valider | Source responsable proposée | Critère de clôture |
+|---|---|---|---|
+| Activité | Date d'ouverture et preuve de numérotation du local | Exploitant / bailleur | Cohérence avec les pièces fiscales et commerciales |
+| Banque | Inventaire des comptes et relevés exhaustifs sur la période demandée | Banque / comptabilité | Titulaire, continuité, affectation et rapprochement |
+| Achats | Registre exhaustif, cinq factures les plus élevées et cinq preuves de règlement | Comptabilité / fournisseurs / banque | Classement sur registre complet, lien facture-paiement, entité et période |
+| Ventes | Registre exhaustif, cinq factures les plus élevées et cinq preuves d'encaissement | Caisse / plateformes / comptabilité / banque | Classement sur registre complet, lien vente-versement-dépôt |
+| Occupation | Bail signé, sous-location ou autorisation, locations pertinentes | Bailleur / exploitant | Droit applicable au site et à l'entité |
+| Permis | Certificat municipal et permis alimentaire applicables | Municipalité / autorité alimentaire / exploitant | Titulaire, lieu, activité, validité |
+| Assurance | Police responsabilité et avenants applicables | Courtier / assureur | Entité, lieu, activité et période couverts |
+| Services | Factures électricité, gaz, téléphone ou justification documentée | Fournisseurs / exploitant | Affectation au site, période et payeur |
+| Autres | Justification de non-application du permis alcool et explications des pièces indisponibles | Exploitant / représentant habilité | Faits établis, pas de déclaration fictive |
+| Transmission | Version finale, bordereau, canal et accord spécifique | Représentant habilité / propriétaire | Accord explicite avant tout envoi |
+
+PENDANT : les pièces historiques déjà intégrées sont conservées sans être substituées aux originaux exhaustifs. Aucun montant inventé. Pour les soldes, rapprocher séparément par compte et période les avis, déclarations, paiements, crédits, intérêts et corrections; pour les CTI/RTI, contrôler facture, taxes effectivement admissibles, attribution, période et absence de double réclamation. Les deux déclarations historiques de juillet-septembre 2026 restent à vérifier quant à leur dépôt. Les 34 couples historiques et deux BMBD sans confirmation finale ne sont pas redéposés. Communications individuelles à récupérer dans le périmètre privé.
+
+APRÈS : bordereau de collecte préparé, mais aucune nouvelle facture originale ni preuve fiscale courante obtenue; aucun calcul définitif ni réponse complète attestés. Aucun accès clicSÉQUR, formulaire, paiement, signature ou envoi. Drive à synchroniser ultérieurement, sans nouvelle demande dans ce fil. Courriel de clôture non envoyé. Dossier non finalisé.
+
+— Taktak
