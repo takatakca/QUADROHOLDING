@@ -55,3 +55,17 @@ Demander explicitement une prolongation jusqu'au 11 janvier 2027 et confirmation
 Originaux privés : réception, validation, rapprochement, résolution des divergences et explications. Décision déjà attendue : approbation du texte, des pièces, du destinataire et du canal. Confirmation de l'autorité nécessaire pour le report. Soldes, CTI/RTI, déclarations, 34 couples, deux BMBD et communications restent ouverts. Benchmark TaxFolder antérieur conservé sans nouvelle recherche. Drive bloqué, non sollicité. Aucun contact, clicSÉQUR, formulaire, paiement, signature ou transmission. Courriel de clôture non envoyé. Dossier non finalisé.
 
 — Taktak
+
+
+## Benchmark direct — Georges Haddad CPA inc. (7 décembre 2026)
+Source publique consultée en lecture documentaire : https://haddadcpa.ca/services/tps-tvq/ . Offre annoncée : inscription TPS/TVQ, déclarations selon fréquence applicable, méthode régulière ou rapide selon admissibilité, rapprochement des livres et accompagnement des demandes RQ/ARC. Aucun tarif, service multisite ou traitement spécifique FP-2010 établi par la source consultée. Aucun contact ni essai.
+| Critère | Prestataire | Processus interne Quadro |
+|---|---|---|
+| Inscription | Service proposé | 34 couples historiques, deux BMBD non confirmés |
+| Déclarations | Production proposée | Brouillons et dépôt ultérieur non certifié |
+| Comptabilité | Rapprochement des livres | Factures et banque encore nécessaires |
+| Demandes fiscales | Accompagnement proposé | Sept lots préparés, originaux manquants |
+| Multisite | Non précisé | Suivi marque/site, sans présumer une entité distincte |
+| Tarifs | Non établis | Pas d'offre commerciale tarifée établie |
+
+Référence officielle : https://www.revenuquebec.ca/fr/entreprises/taxes/tpstvh-et-tvq/declaration-de-la-tps-et-de-la-tvq/ et https://www.revenuquebec.ca/fr/entreprises/cycle-de-vie/demarrer-une-entreprise/inscription-aux-fichiers-de-revenu-quebec/ . Certaines divisions peuvent demander des déclarations distinctes via FP-2010; éviter les inscriptions en double. Recommandations : contrôle par entité/compte/période, validation comptable, suivi des accusés et des demandes de renseignements. Comparaison de services, pas affirmation que Quadro commercialise une offre CPA. Aucune nouvelle preuve fiscale ni autorisation; échéance initiale et proposition de report inchangées. Drive non sollicité, aucune authentification, transmission, signature, paiement ou formulaire. Benchmark TaxFolder historique conservé.
