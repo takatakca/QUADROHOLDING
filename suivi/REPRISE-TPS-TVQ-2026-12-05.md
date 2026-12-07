@@ -84,3 +84,16 @@ PENDANT : les pièces historiques déjà intégrées sont conservées sans être
 APRÈS : bordereau de collecte préparé, mais aucune nouvelle facture originale ni preuve fiscale courante obtenue; aucun calcul définitif ni réponse complète attestés. Aucun accès clicSÉQUR, formulaire, paiement, signature ou envoi. Drive à synchroniser ultérieurement, sans nouvelle demande dans ce fil. Courriel de clôture non envoyé. Dossier non finalisé.
 
 — Taktak
+
+
+---
+
+## 2026-12-07 13:43 EST — suivi de la tentative d'authentification de cette reprise
+
+Cette note concerne uniquement la tentative d'authentification suivie dans cette branche de travail; elle ne remplace pas les constats des suivis parallèles.
+
+La tentative d'authentification de cette reprise a été interrompue; aucun contrôle fiscal LIVE n'a été vérifié dans cette branche. Aucune connexion réussie n'a été confirmée et l'état de session de cette tentative reste non confirmé. Aucune nouvelle tentative automatique n'est engagée. Ce constat ne permet pas de conclure à une panne de Revenu Québec ni à un échec des identifiants.
+
+Les livrables privés déjà sauvegardés sont conservés. Le dossier fiscal reste ouvert; cette note ne constitue ni une clôture ni une nouvelle validation fiscale. Aucun envoi externe, achat ou paiement effectué dans cette mise à jour.
+
+— Taktak, 2026-12-07, heure de Montréal.
