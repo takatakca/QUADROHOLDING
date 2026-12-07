@@ -46,3 +46,10 @@ Cette vérification termine le lot documentaire de la présente passe. Elle ne c
 Aucun achat, paiement, envoi gouvernemental, nouvelle inscription ou réinscription effectué dans cette reprise. Le dossier reste ouvert.
 
 — Taktak
+
+
+## 7 décembre 2026 — complément de contrôle documentaire — Taktak
+
+Notes de reprise et projet privé relus. Deux pièces historiques bancaires/commerciales déjà intégrées au projet sont conservées sans les assimiler à une preuve actuelle. Deux copies d'un avenant historique d'assurance ont été relues : elles concernent un ancien établissement et une période expirée; elles ne prouvent pas la responsabilité civile actuelle du site visé. Un rapport de travaux à l'adresse visée concerne un tiers et reste un projet à valider; il ne prouve pas le droit d'occupation de Quadro. Les cinq achats et ventes avec paiements, les relevés exhaustifs, le droit d'occupation, l'assurance, les permis et services applicables restent ouverts. Les 34 couples historiques et les deux dossiers sans confirmation finale ne sont pas redéposés. Communications manquantes non récupérées. Aucun accès clicSÉQUR tenté ni demandé; dépendance propriétaire réservée. Aucune transmission fiscale ni courriel de clôture. Analyse concurrentielle non effectuée. Dossier non finalisé.
+
+— Taktak
