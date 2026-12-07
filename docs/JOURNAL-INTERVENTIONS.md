@@ -308,3 +308,8 @@ Manquants bloquants : A03 ouverture/adresse; A04 relevés exhaustifs (pièce his
 APRÈS : dossier de contrôle prêt pour réception, pas dossier fiscal complet prêt à envoyer. Aucun original nouveau, contact, accès clicSÉQUR, formulaire, paiement, signature ou transmission. Drive non synchronisé. Directives sites FR/EN/ES, inscription/rabais, aide mobile et Loi 25 hors périmètre de ce dépôt administratif, non testées ni certifiées. Courriel TERMINÉ — TPS TVQ non envoyé. Dossier non finalisé.
 
 — Taktak
+
+
+## 2026-12-07 08:26 EST — consolidation documentaire
+AVANT : suivi et journal relus; Drive bloqué, non sollicité. PENDANT : document autonome [dossier consolidé](../suivi/DOSSIER-CONTROLE-TPS-TVQ-2026-12-07.md) créé au commit 275fad794ab7f5ede1d2120252d6f8e26006c16a et relu après création. Sept lots, critères par pièce, ordre de réception, bordereau distinguant inventaire historique et zéro pièce effectivement jointe, dépendances et proposition de report. Échéance initiale maintenue. APRÈS : aucun original nouveau, aucun contact, aucune demande renouvelée, aucun clicSÉQUR, formulaire, paiement, signature ou transmission. Drive non synchronisé. Autorisation déjà attendue et originaux privés nécessaires; confirmation de l'autorité nécessaire au report. Dossier non finalisé; courriel TERMINÉ — TPS TVQ non envoyé. Benchmark antérieur conservé, pas de nouvelle analyse.
+— Taktak
