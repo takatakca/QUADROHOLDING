@@ -318,3 +318,16 @@ AVANT : suivi et journal relus; Drive bloqué, non sollicité. PENDANT : documen
 ## 2026-12-07 08:51 EST — benchmark direct TPS/TVQ
 AVANT : suivi, journal et dossier consolidé relus. PENDANT : offre publique Georges Haddad CPA et règles RQ consultées en lecture seule; comparaison intégrée au dossier consolidé, commit db4f935dc9a18a283c871c36ca4b6307464bb0d3; relecture intégrale après écriture, égalité exacte du contenu : true. APRÈS : aucun original, contact, accès Drive ou clicSÉQUR, formulaire, paiement, signature, transmission ou nouvelle demande d'autorisation. Échéance initiale et report proposé inchangés. Drive non synchronisé; dossier non finalisé, courriel de clôture non envoyé.
 — Taktak
+
+
+---
+
+## 2026-12-07 13:43 EST — suivi de la tentative d'authentification de cette reprise
+
+Cette note concerne uniquement la tentative d'authentification suivie dans cette branche de travail; elle ne remplace pas les constats des suivis parallèles.
+
+La tentative d'authentification de cette reprise a été interrompue; aucun contrôle fiscal LIVE n'a été vérifié dans cette branche. Aucune connexion réussie n'a été confirmée et l'état de session de cette tentative reste non confirmé. Aucune nouvelle tentative automatique n'est engagée. Ce constat ne permet pas de conclure à une panne de Revenu Québec ni à un échec des identifiants.
+
+Les livrables privés déjà sauvegardés sont conservés. Le dossier fiscal reste ouvert; cette note ne constitue ni une clôture ni une nouvelle validation fiscale. Aucun envoi externe, achat ou paiement effectué dans cette mise à jour.
+
+— Taktak, 2026-12-07, heure de Montréal.
