@@ -1,20 +1,22 @@
 # QUADROHOLDING — File des tâches
 
-**Mise à jour : 8 décembre 2026, 01 h 05, heure de Montréal — signé Taktak.**
+**Mise à jour : 8 décembre 2026, 02 h 22, heure de Montréal — signé Taktak.**
 Version publique et assainie. La version détaillée (sources, pièces, conditions de clôture) est le suivi privé des quinze actions dans Google Drive. Ne rien reprendre qui y est marqué acquis.
 
 Légende : **Dépend de** = ce qui doit arriver avant que l'action avance. « Matt » = accord ou geste du propriétaire. Aucune action ne comporte d'achat.
+
+Dernière relève vérifiée : [passe du 8 décembre commencée à 01 h 48](../suivi/REPRISE-15-ACTIONS-2026-12-08-0148.md). Les 21 valeurs documentaires mises à jour sont relues; aucune des quinze actions globales n'est clôturée.
 
 ## Quinze actions administratives ouvertes
 
 | Nº | Action | Prochaine étape | Dépend de |
 |---|---|---|---|
 | 1 | Réponse à une demande de Revenu Québec visant un établissement (**priorité, échéance du 11 décembre 2026**) | Décision de Matt : demande de report déjà rédigée (au 11 janvier 2027, non accordée) ou réponse avec les pièces disponibles; puis recevoir et contrôler les pièces selon le [dossier de contrôle](../suivi/DOSSIER-CONTROLE-TPS-TVQ-2026-12-07.md) (0 annexe prioritaire sur 9 validée) | Pièces de l'entreprise et de tiers; **oui de Matt** sur le texte final, les pièces, le destinataire et le canal |
-| 2 | Autres communications de Revenu Québec | Lire chaque communication et sa réponse éventuelle, compte par compte | Consultation par le représentant habilité |
+| 2 | Autres communications de Revenu Québec | Utiliser la nouvelle matrice de provenance des 17 originaux manquants; obtenir les originaux, les quatre captures complètes et les réponses par compte | Consultation par le représentant habilité |
 | 3 | Adresse de correspondance de l'impôt des sociétés | Confirmer l'adresse courante et le sort du courrier retourné | Représentant habilité; aucun changement sans oui de Matt |
-| 4 | T2 / CO-17 et rapprochements 2024–2026 | Les 42 références supplémentaires sont qualifiées (ne pas refaire); obtenir les pièces des exceptions, la banque, la balance finale, les écritures de clôture et les justificatifs de frais | Comptable et pièces bancaires; **envoi au comptable : oui de Matt** |
+| 4 | T2 / CO-17 et rapprochements 2024–2026 | Conserver les 42 références qualifiées et le pont des 28 écritures d'équipement; résoudre leurs attributions et le nouvel écart de ventes; obtenir banque, balance finale, écritures de clôture et justificatifs de frais | Comptable et pièces bancaires; **envoi au comptable : oui de Matt** |
 | 5 | Deux dossiers BMBD | Vérifier accusés et paramètres avant toute démarche; aucune réinscription en double | Consultation du suivi par le représentant habilité; oui de Matt par dossier |
-| 6 | 35 noms hors restauration | Établir activité réelle, entité, livres et signataire, nom par nom | Faits fournis par Matt |
+| 6 | 35 noms hors restauration | Établir activité réelle, entité, livres et signataire, nom par nom; trois nouvelles pistes sont qualifiées sans combler la description individuelle manquante | Faits fournis par Matt |
 | 7 | Registraire des entreprises | Consulter la fiche publique courante et la comparer à la grille préparée | **Geste de Matt lui-même** : acceptation des conditions du registre public (aucun agent ne coche ni ne redemande) |
 | 8 | ARC — retenues sur la paie | Confirmer le compte, les paramètres et les périodes avec les preuves de paie | Pièces de paie; représentant habilité |
 | 9 | CNESST employeur | Obtenir la décision et rapprocher la chronologie des salaires | Décision de l'organisme |
@@ -24,6 +26,8 @@ Légende : **Dépend de** = ce qui doit arriver avant que l'action avance. « Ma
 | 13 | Hydro-Québec (efficacité énergétique) | Obtenir une facture du bon titulaire et établir l'admissibilité | Facture, droit d'installer, équipement, devis |
 | 14 | Services Québec | Rapprocher salariés, employeurs, contrats, heures et salaires réels | Données du bon employeur |
 | 15 | Emplois d'été Canada 2027 | Chercher seulement la preuve d'un dépôt antérieur à la fermeture de l'appel | Aucune nouvelle demande rétroactive |
+
+Le courriel de fin reste **non envoyé** tant que tous les items ne sont pas vérifiés. Aucun envoi externe, dépôt ou correction sans accord de Matt sur l'item exact.
 
 ## Tâches du dépôt
 
