@@ -408,3 +408,24 @@ Le contrôle porte sur les seules nouvelles pièces et décisions depuis la coup
 Aucun achat, acceptation REQ, session fiscale authentifiée ou envoi externe. Le courriel de fin reste conditionné à la vérification de tous les items.
 
 — Taktak
+
+
+---
+
+## 2026-12-08 03:09 EST — PENDANT / APRÈS : reprise demandée à 02 h 37
+
+**PENDANT :** les contrôles incrémentaux des arrivées ont distingué notifications, autres projets et publications internes des justificatifs. Aucun nouveau document reçu permettant une clôture n'a été identifié dans les fenêtres consignées. Une source historique précisément référencée a fourni trois pistes d'équipement supplémentaires, recoupées indépendamment; les notes d'avancement ont été inscrites dans Drive et l'issue nº 7.
+
+**APRÈS :** le même pont privé des vingt-huit écritures comporte désormais vingt écritures avec piste et huit sans candidat. Dix-huit champs documentaires de trois lignes ont changé; les vingt-cinq autres lignes et les montants sont préservés. Un brouillon comptable unique et un registre de quatre annexes exactement identifiées sont sauvegardés pour revue, sans approbation, nouveau mandat ou envoi.
+
+Trois valeurs LIVE de l'action comptable ont été mises à jour et relues sur une portée de vingt et une cellules. Les dix-huit voisines, les formats et attributs inspectés sont conservés. L'export confirme exactement les trois changements attendus, sans autre modification des valeurs, formules, formats ou dimensions; les six onglets et le registre sont préservés. Les trois fichiers canoniques conservent leurs identifiants privés et leur historique applicable.
+
+Rapport privé et paquet complémentaire de cinquante-trois fichiers sauvegardés, avec contrôle de taille, empreintes, manifeste et intégrité. Notes finales ajoutées aux deux journaux privés. Les détails et liens privés restent dans Drive.
+
+Relève de cette passe : [REPRISE-15-ACTIONS-2026-12-08-0237](../suivi/REPRISE-15-ACTIONS-2026-12-08-0237.md). PROJECT_STATUS et TASK_QUEUE sont alignés et relus. Les quinze conditions de clôture restent explicites. Les acquis antérieurs et l'analyse concurrentielle sont conservés.
+
+**373 opérations classées; quinze actions globales ouvertes.** Priorité maintenue avant l'échéance calculée du 11 décembre, sans report accordé vérifié. Les pièces exhaustives, affectations comptables, banque, paramètres d'exploitation et décisions administratives restent attendus.
+
+Aucun achat, acceptation REQ, session fiscale authentifiée, partage ou envoi à un tiers, correction ou dépôt. **Projet non déclaré à 100 %; courriel de fin NON ENVOYÉ selon la condition de tous les items effectivement vérifiés.** Toute transmission exige la validation spécifique de Matt.
+
+— **Taktak**
