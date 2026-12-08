@@ -1,11 +1,11 @@
 # QUADROHOLDING — File des tâches
 
-**Mise à jour : 8 décembre 2026, 04 h 32, heure de Montréal — signé Taktak.**
+**Mise à jour : 8 décembre 2026, 05 h 09, heure de Montréal — signé Taktak.**
 Version publique et assainie. La version détaillée (sources, pièces, conditions de clôture) est le suivi privé des quinze actions dans Google Drive. Ne rien reprendre qui y est marqué acquis.
 
 Légende : **Dépend de** = ce qui doit arriver avant que l'action avance. « Matt » = accord ou geste du propriétaire. Aucune action ne comporte d'achat.
 
-Dernière relève vérifiée : [reprise du 8 décembre demandée à 04 h 06](../suivi/REPRISE-15-ACTIONS-2026-12-08-0406.md). Le brouillon de clarification RQ est corrigé en place conformément aux notes; la demande explicite de report reste non approuvée et non envoyée. Les huit écritures sont re-vérifiées sans nouveau candidat; vingt pistes et huit résiduelles sont conservées. Le brouillon comptable unique, ses quatre annexes et le lot RQ interne restent acquis. Les 135 cellules LIVE et 90 champs du CSV concordent sans mutation; aucune des quinze actions globales n’est clôturée.
+Dernière relève vérifiée : [reprise du 8 décembre demandée à 04 h 55](../suivi/REPRISE-15-ACTIONS-2026-12-08-0455.md). Deux contrôles internes du brouillon comptable et du registre précisent le canal exact à faire approuver. Corps externe et annexes inchangés. Les huit écritures sont revalidées sur sources identiques et nouvelles réceptions sans nouveau candidat; vingt pistes et huit résiduelles restent le décompte. Aucun nouveau justificatif ou accord exact identifié jusqu’à 04:55:25 EST. Les 135 cellules natives et 90 champs du CSV concordent sans mutation; quinze actions globales ouvertes.
 
 ## Quinze actions administratives ouvertes
 
@@ -14,7 +14,7 @@ Dernière relève vérifiée : [reprise du 8 décembre demandée à 04 h 06](../
 | 1 | Réponse à une demande de Revenu Québec visant un établissement (**priorité, échéance du 11 décembre 2026**) | Revoir le lot interne assemblé (quatre PDF historiques et projet inchangé). Décision de Matt : texte de clarification/report corrigé (demande explicite au 11 janvier 2027, confirmation écrite et canal sécurisé, non accordée) ou réponse avec les pièces disponibles; puis recevoir et contrôler les pièces selon le [dossier de contrôle](../suivi/DOSSIER-CONTROLE-TPS-TVQ-2026-12-07.md) (0 annexe prioritaire sur 9 validée) | Pièces de l'entreprise et de tiers; **oui de Matt** sur le texte final, les pièces, le destinataire et le canal |
 | 2 | Autres communications de Revenu Québec | Utiliser la nouvelle matrice de provenance des 17 originaux manquants; obtenir les originaux, les quatre captures complètes et les réponses par compte | Consultation par le représentant habilité |
 | 3 | Adresse de correspondance de l'impôt des sociétés | Confirmer l'adresse courante et le sort du courrier retourné | Représentant habilité; aucun changement sans oui de Matt |
-| 4 | T2 / CO-17 et rapprochements 2024–2026 | Conserver les 42 références et le pont des 28 écritures (20 pistes, 8 sans candidat); conserver les nouvelles recherches fournisseur/contreparties documentées et utiliser le brouillon unique avec ses quatre annexes inchangées, pour la revue de Matt; résoudre attributions, écarts, banque, balance finale, clôture et frais | Comptable et pièces bancaires; **envoi au comptable : oui de Matt** |
+| 4 | T2 / CO-17 et rapprochements 2024–2026 | Conserver les 42 références et le pont des 28 écritures (20 pistes, 8 sans candidat); conserver les nouvelles recherches fournisseur/contreparties documentées et utiliser le brouillon unique et son registre précisant le canal exact à faire approuver, avec les quatre annexes inchangées, pour la revue de Matt; résoudre attributions, écarts, banque, balance finale, clôture et frais | Comptable et pièces bancaires; **envoi au comptable : oui de Matt** |
 | 5 | Deux dossiers BMBD | Vérifier accusés et paramètres avant toute démarche; aucune réinscription en double | Consultation du suivi par le représentant habilité; oui de Matt par dossier |
 | 6 | 35 noms hors restauration | Établir activité réelle, entité, livres et signataire, nom par nom; trois nouvelles pistes sont qualifiées sans combler la description individuelle manquante | Faits fournis par Matt |
 | 7 | Registraire des entreprises | Consulter la fiche publique courante et la comparer à la grille préparée | **Geste de Matt lui-même** : acceptation des conditions du registre public (aucun agent ne coche ni ne redemande) |
