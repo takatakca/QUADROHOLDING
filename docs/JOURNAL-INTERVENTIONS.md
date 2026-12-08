@@ -483,3 +483,14 @@ Les notes finales du journal central et du journal TPS de Drive sont écrites et
 **Projet non complété à 100 %. Courriel « TERMINÉ — QUADRO » NON ENVOYÉ**, car la condition explicite antérieure de tous les items vérifiés n’est pas levée. Aucun achat, envoi externe, partage à un tiers, correction administrative, dépôt, session fiscale authentifiée ou consentement REQ.
 
 — **Taktak**
+
+
+## 2026-12-08 04 h 57 EST — AVANT : reprise demandée à 04:55
+
+Notes GitHub et journaux privés relus LIVE; base 0406 conservée. Les 373 opérations classées, quinze actions ouvertes, vingt pistes et huit écritures sans candidat ne sont pas reprises à zéro. Le correctif RQ de la passe précédente reste acquis.
+
+Contrôle borné des réceptions nouvelles, des sources des huit écritures et des conditions de clôture; aucune nouvelle recherche identique sans indice. La préparation peut avancer seulement sur des faits vérifiés ou une décision précise. Échéance calculée du 11 décembre maintenue sans report accordé vérifié.
+
+Aucun achat, envoi externe, dépôt, session fiscale ou acceptation REQ. Notification de fin toujours conditionnée à la vérification de tous les items.
+
+— Taktak
