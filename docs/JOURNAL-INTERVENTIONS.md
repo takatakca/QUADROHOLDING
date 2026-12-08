@@ -331,3 +331,37 @@ La tentative d'authentification de cette reprise a été interrompue; aucun cont
 Les livrables privés déjà sauvegardés sont conservés. Le dossier fiscal reste ouvert; cette note ne constitue ni une clôture ni une nouvelle validation fiscale. Aucun envoi externe, achat ou paiement effectué dans cette mise à jour.
 
 — Taktak, 2026-12-07, heure de Montréal.
+---
+
+## 2026-12-05 22:52 EST — APRÈS : passe du 5 décembre au soir (consigné le 7 décembre à 02 h 55)
+
+- Entrée APRÈS de la passe ouverte à 22 h 49, écrite en retard : la conversation s'est arrêtée avant sa note de fin. Heures reprises des horodatages des outils.
+- Contrôles LIVE faits : portail fiscal entreprises atteint à 22 h 50–22 h 52, page d'authentification seulement, **aucune session**, aucune connexion tentée. QuickBooks connecté : une seule compagnie, « TAKATAK », sans transaction, donc inutilisable pour Quadro. Lot Drive « solde Downloads » : note DÉBUT sans FIN à ce moment; rien déplacé par cette passe.
+- Fait : complément privé au bordereau de la réponse administrative prioritaire (contrôles, pièces cherchées et non trouvées, liste courte de ce que seul Matt peut fournir, calendrier proposé), déposé en privé et relu par téléchargement. **Non transmis.**
+- Non fait par cette passe : la clôture documentaire de l'issue nº 7, publiée ensuite par une autre passe le 6 décembre.
+- Aucun achat, paiement, envoi externe, dépôt ou modification de compte.
+
+— Signé : Taktak, 2026-12-07, heure de Montréal.
+
+
+---
+
+## 2026-12-07 02:53 EST — AVANT : reprise de finalisation QUADROHOLDING
+
+- Notes relues : commits et PR nº 8 du 6 décembre, huit commentaires de l'issue nº 7 (dernier à 02 h 34), compte rendu privé des quinze actions déposé à 02 h 51.
+- État de départ : 373 opérations classées (acquis), quinze actions ouvertes, aucune condition de clôture remplie, réponse administrative prioritaire non transmise.
+- Périmètre : ajouter par-dessus l'existant les fichiers standard de reprise (PROJECT_STATUS, TASK_QUEUE, AGENT_HANDOFF, DEPLOYMENT, DECISIONS) et les liens du README; notes de fin; courriel de fin de passe demandé par Matt.
+- Directives des sites (Loi 25, FR/EN/ES, pop-up, bulle d'aide) : sans objet ici, aucun site dans ce dépôt; consignées dans DEPLOYMENT.md pour les autres dépôts.
+
+— Signé : Taktak, 2026-12-07, heure de Montréal.
+
+
+---
+
+## 2026-12-08 00:51 EST — AVANT, PENDANT et APRÈS : finalisation des fichiers de reprise
+
+- AVANT : la passe du 7 décembre à 02 h 53 s'est arrêtée avant de pousser ses fichiers; reprise à 00 h 51. Notes relues LIVE : 19 commits ajoutés sur main depuis, six commentaires nouveaux sur l'issue nº 7 (dernier à 00 h 43), livrables privés déposés jusqu'à 00 h 51.
+- PENDANT : fichiers standard de reprise rebasés sur main et alignés sur l'état le plus récent : échéance du 11 décembre maintenue, brouillon de report non accordé, 0 annexe prioritaire sur 9 validée, 42 références qualifiées, geste REQ réservé à Matt seul. Conflit d'ajout dans ce journal résolu en conservant les deux blocs intégralement.
+- APRÈS : voir l'entrée de fin de cette passe, écrite après fusion et relecture sur main.
+
+— Signé : Taktak, 2026-12-08, heure de Montréal.

@@ -1,0 +1,33 @@
+# QUADROHOLDING — Décisions
+
+**Mise à jour : 8 décembre 2026, 01 h 05, heure de Montréal — signé Taktak.**
+Registre des décisions qui encadrent le dossier, avec leur source. Les décisions de Matt ne sont pas rouvertes par les agents.
+
+## Décisions en vigueur
+
+| Date | Décision | Source |
+|---|---|---|
+| 2026-10-31 | Lire la donnée réelle avant toute saisie; conflit entre sources = arrêt et question à Matt | Issue nº 2 (règle permanente de Matt) |
+| 2026-11-03 | Les pièces et coordonnées du dossier restent dans le dossier privé Google Drive; ce dépôt public ne reçoit que la coordination | README, compte rendu REQ du 3 novembre |
+| 2026-11-04 | Consigner chaque intervention; distinguer inventaire, extraction, lecture vérifiée et validation comptable | [Consignes de continuité](../CONTINUITE-DOCUMENTAIRE-2026-11-04.md) |
+| 2026-12-05 | Aucun achat; aucun envoi externe sans le oui de Matt par item, un à la fois | Règles de la flotte et consignes de reprise |
+| 2026-12-05 | LIVE seulement; aucun WordPress; MongoDB interdit, PostgreSQL sur Coolify seulement; courriel par SMTP seulement, jamais Resend | Règles de la flotte |
+| 2026-12-05 | Les 34 couples marque/emplacement rapportés actifs au 30 novembre ne sont pas redéposés | [Suivi TPS/TVQ](../suivi/REPRISE-TPS-TVQ-2026-12-05.md) |
+| 2026-12-06 | Les 373 opérations de classement sont acquises et ne sont pas refaites | [Note de finalisation](FINALISATION-ET-BENCHMARK-2026-12-06.md) |
+| 2026-12-06/07 | Aucun agent ne tente de session fiscale authentifiée; les confirmations viennent du représentant habilité | Issue nº 7 |
+| 2026-12-07 | Ne jamais remplacer le travail existant : travailler par-dessus | Directive de Matt du 7 décembre |
+| 2026-12-07 | L'acceptation des conditions du registre public REQ est un geste de Matt seul : aucun agent ne coche, ne redemande ni ne cherche la fiche par détour | [Reprise du 7 décembre au soir](../suivi/REPRISE-15-ACTIONS-2026-12-07-SOIR.md) |
+| 2026-12-07 | L'échéance du 11 décembre est maintenue tant qu'aucun report n'est confirmé par écrit par l'organisme | [Dossier de contrôle](../suivi/DOSSIER-CONTROLE-TPS-TVQ-2026-12-07.md) |
+| 2026-12-07 | Fin de passe signalée par le courriel « TERMINÉ — [projet] » à l'adresse indiquée par Taktak, avec le fait, le vérifié et le reste | Directive de Matt du 7 décembre |
+
+## Décisions en attente (réservées au propriétaire)
+
+| Sujet | Options | Remarque |
+|---|---|---|
+| Visibilité du dépôt public | Le rendre privé; ou garder un index public expurgé et traiter l'historique | Un commit correctif ne retire pas les versions antérieures de l'historique; une réécriture d'historique est irréversible pour les copies déjà faites. Aucune modification de visibilité faite par un agent. |
+| Réponse prioritaire à Revenu Québec, échéance du 11 décembre | Envoyer la demande de report déjà rédigée (au 11 janvier 2027), ou répondre avec les pièces disponibles | Deux envois externes distincts : oui de Matt sur le texte, les pièces, le destinataire et le canal |
+| Conditions d'utilisation du registre public REQ | Matt accepte lui-même, ou non, pour consulter la fiche courante | Consultation gratuite; aucune démarche de dépôt |
+| Chaque transmission aux organismes | Oui / non par item | Texte final, pièces exactes, destinataire et canal présentés d'abord |
+| Responsable Loi 25 des sites du groupe | Confirmer par écrit la délégation au responsable désigné | Voir [DEPLOYMENT.md](DEPLOYMENT.md) |
+
+— Taktak

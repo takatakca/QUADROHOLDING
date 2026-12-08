@@ -39,4 +39,14 @@ Une fiche par institution, mise à jour à chaque reprise :
 
 [Suivi public de reprise — 5 décembre 2026, signé Taktak](suivi/REPRISE-TPS-TVQ-2026-12-05.md) : rapprochement des preuves privées récentes, prévention des doublons et lot documentaire vérifié; dossier fiscal ouvert, accès LIVE authentifié et preuves complémentaires restant à obtenir. Ce suivi ne remplace pas une vérification courante du portail.
 
-Dernière mise à jour : 5 décembre 2026 — Taktak (reprise documentaire et correction du statut historique de transmission REQ).
+## Reprise et état courant
+
+- [État du projet](docs/PROJECT_STATUS.md) — ce qui est acquis, ouvert et bloqué.
+- [File des tâches](docs/TASK_QUEUE.md) — les quinze actions administratives ouvertes et leurs dépendances.
+- [Relève des agents](docs/AGENT_HANDOFF.md) — ordre de lecture, façon de travailler, interdits.
+- [Décisions](docs/DECISIONS.md) — décisions en vigueur et décisions réservées au propriétaire.
+- [Déploiement](docs/DEPLOYMENT.md) — aucun déploiement : dépôt documentaire.
+- [Finalisation et benchmark du 6 décembre 2026](docs/FINALISATION-ET-BENCHMARK-2026-12-06.md).
+- Suivis publics récents : [dossier de contrôle TPS/TVQ](suivi/DOSSIER-CONTROLE-TPS-TVQ-2026-12-07.md), [reprise des quinze actions du 7 décembre au soir](suivi/REPRISE-15-ACTIONS-2026-12-07-SOIR.md), [relève TPS/TVQ du 8 décembre](suivi/RELEVE-TPS-TVQ-2026-12-08-0011.md).
+
+Dernière mise à jour : 8 décembre 2026 — Taktak (fichiers standard de reprise ajoutés; quinze actions toujours ouvertes; échéance du 11 décembre maintenue). Mise à jour précédente : 5 décembre 2026 — Taktak (reprise documentaire et correction du statut historique de transmission REQ).
