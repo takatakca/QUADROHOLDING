@@ -589,3 +589,12 @@ Rapport privé et archive complémentaire de 18 fichiers sauvegardés; tailles, 
 **Aucun envoi ni transmission. Courriel « TERMINÉ — QUADRO » NON ENVOYÉ**, conformément à l’ordre actuel et à la condition antérieure de tous les items vérifiés. Aucun achat, partage à un tiers, signature, correction administrative, dépôt, session fiscale authentifiée ou acceptation REQ.
 
 — **Taktak**
+
+
+## 2026-12-08 06 h 25 EST — AVANT : reprise demandée à 06:25
+
+Relève 0605, état GitHub, dernier commentaire de suivi et deux journaux Drive relus. Acquis conservés. Contrôle individuel des huit écritures, de l’écart comptable et des quinze conditions; nouvelles réceptions strictement après 06:05:31 et jusqu’à 06:25:08 EST inclus. Pas de réextraction ou recherche historique identique sans indice.
+
+Échéance calculée du 11 décembre maintenue selon la base, prolongation du 11 janvier seulement préparée et non envoyée, aucun report accordé vérifié. Les neuf priorités restent à confronter aux nouvelles sources. Aucun envoi ni transmission, achat, dépôt, session fiscale ou acceptation REQ. Notification de fin non envoyée.
+
+— Taktak
