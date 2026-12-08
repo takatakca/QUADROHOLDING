@@ -494,3 +494,20 @@ Contrôle borné des réceptions nouvelles, des sources des huit écritures et d
 Aucun achat, envoi externe, dépôt, session fiscale ou acceptation REQ. Notification de fin toujours conditionnée à la vérification de tous les items.
 
 — Taktak
+
+
+## 2026-12-08 05 h 11 EST — PENDANT / APRÈS : reprise demandée à 04:55
+
+**PENDANT :** notes et sources LIVE relues; contrôle unique des nouvelles réceptions jusqu’à 04:55:25 EST, sans nouveau justificatif primaire, accord exact ou prolongation accordée identifié dans le périmètre accessible. Les sources des huit écritures restent identiques et les huit causes demeurent ouvertes. Une formulation de réserve est précisée à partir de la qualification historique; aucun candidat ni condition de fond supprimée. Aucune recherche historique répétée sans indice.
+
+Les contrôles internes du brouillon comptable et du registre des annexes précisent désormais le canal exact de transmission à faire approuver par Matt. Un ajout par fichier publié en place, versions d’avant et diff préservés. Reconstruction indépendante et métadonnées LIVE concordantes; corps externe, chiffres et quatre annexes inchangés. Aucun canal ou destinataire choisi par hypothèse, aucun envoi.
+
+**APRÈS :** rapport privé et complément de 27 fichiers sauvegardés, tailles/empreintes et intégrité vérifiées. Les 135 cellules natives et 90 champs CSV concordent avec le dernier état; aucune mutation du suivi ni nouvel export. Les sources RQ et l’analyse concurrentielle restent acquises et inchangées.
+
+Les notes finales des journaux central et TPS de Drive sont écrites et relues, textes exacts ajoutés et historiques préservés. La [relève 0455](../suivi/REPRISE-15-ACTIONS-2026-12-08-0455.md), PROJECT_STATUS et TASK_QUEUE sont publiés et relus. Les liens et empreintes privés restent dans Drive.
+
+**373 opérations classées conservées; quinze actions globales ouvertes; vingt pistes sur vingt-huit et huit sans candidat précis. Projet non complété à 100 %.** Échéance calculée RQ du 11 décembre maintenue; prolongation au 11 janvier seulement préparée, non envoyée et non accordée. Les quinze conditions sont reprises dans la relève; une nouvelle pièce primaire ou décision exacte est nécessaire à une avancée de fond.
+
+**Courriel « TERMINÉ — QUADRO » NON ENVOYÉ**, selon la condition antérieure de tous les items effectivement vérifiés. Aucun achat, envoi externe, partage à un tiers, correction administrative, dépôt, session fiscale authentifiée ou consentement REQ.
+
+— **Taktak**
