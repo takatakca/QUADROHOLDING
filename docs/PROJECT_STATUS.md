@@ -1,6 +1,6 @@
 # QUADROHOLDING — État du projet
 
-**Dernière mise à jour : 8 décembre 2026, 01 h 05, heure de Montréal — signé Taktak.**
+**Dernière mise à jour : 8 décembre 2026, 02 h 22, heure de Montréal — signé Taktak.**
 Ce dépôt est **public** : aucune donnée fiscale, aucun montant, aucun numéro de dossier ou de compte, aucune adresse personnelle, aucune pièce et aucun lien vers un dossier privé. Le détail vit dans le dossier privé Google Drive du propriétaire.
 
 ## Nature du dépôt
@@ -12,14 +12,16 @@ Index public et journal de coordination du dossier administratif de Quadro Holdi
 | Volet | État au 8 décembre 2026 | Source publique |
 |---|---|---|
 | Classement documentaire Drive | **373 opérations classées et contrôlées.** Acquis : ne pas refaire. | [Issue nº 7](https://github.com/takatakca/QUADROHOLDING/issues/7), [finalisation du 6 décembre](FINALISATION-ET-BENCHMARK-2026-12-06.md) |
-| Quinze actions administratives | **Toutes ouvertes.** Reprises une par une les 7 et 8 décembre; aucune condition de clôture remplie. | [TASK_QUEUE.md](TASK_QUEUE.md), [reprise du 7 décembre au soir](../suivi/REPRISE-15-ACTIONS-2026-12-07-SOIR.md) |
-| Réponse prioritaire à Revenu Québec (un établissement) | **Échéance du 11 décembre 2026 maintenue.** Dossier de contrôle prêt à recevoir les pièces, **0 annexe prioritaire sur 9 validée**, projet de réponse non transmis. Brouillon de demande de report au 11 janvier 2027 : **non signé, non transmis, non accordé**. | [Dossier de contrôle](../suivi/DOSSIER-CONTROLE-TPS-TVQ-2026-12-07.md), [relève du 8 décembre](../suivi/RELEVE-TPS-TVQ-2026-12-08-0011.md) |
-| Rapprochements comptables (T2 / CO-17) | Archives de plateforme récupérées; **42 références supplémentaires qualifiées une par une**; aucun encaissement bancaire confirmé par les pièces disponibles. Balance finale et écritures de clôture manquantes. | Issue nº 7 (commentaires des 7 et 8 décembre) |
-| Inscriptions TPS/TVQ des marques | 34 couples marque/emplacement rapportés actifs au 30 novembre : **ne pas redéposer**. Deux dossiers BMBD et 35 autres noms à qualifier. | [Suivi TPS/TVQ](../suivi/REPRISE-TPS-TVQ-2026-12-05.md) |
+| Quinze actions administratives | **Toutes ouvertes.** Reprises une par une les 7 et 8 décembre; aucune des quinze actions globales n'est clôturée. Les travaux documentaires terminés restent acquis. | [TASK_QUEUE.md](TASK_QUEUE.md), [relève de la passe du 8 décembre à 01 h 48](../suivi/REPRISE-15-ACTIONS-2026-12-08-0148.md) |
+| Réponse prioritaire à Revenu Québec (un établissement) | **Échéance calculée du 11 décembre 2026; aucun report accordé vérifié.** Dossier de contrôle prêt à recevoir les pièces, **0 annexe prioritaire sur 9 validée**, projet de réponse non transmis. Brouillon de demande de report au 11 janvier 2027 : **non signé, non transmis, non accordé**. | [Dossier de contrôle](../suivi/DOSSIER-CONTROLE-TPS-TVQ-2026-12-07.md), [relève du 8 décembre](../suivi/RELEVE-TPS-TVQ-2026-12-08-0011.md) |
+| Rapprochements comptables (T2 / CO-17) | **42 références de plateforme déjà qualifiées**; pont de 28 écritures d'équipement terminé, avec 17 écritures associées à des pistes documentaires, sans attribution comptable certifiée. Un nouvel écart de ventes est isolé. Aucun encaissement bancaire confirmé; balance finale et écritures de clôture manquantes. | Issue nº 7 (commentaires des 7 et 8 décembre) |
+| Inscriptions TPS/TVQ des marques | 34 couples marque/emplacement rapportés actifs au 30 novembre : **ne pas redéposer**. Matrices BMBD et 35 noms conservées. Trois pistes supplémentaires qualifiées, sans nouvelle preuve des paramètres d'exploitation manquants. | [Suivi TPS/TVQ](../suivi/REPRISE-TPS-TVQ-2026-12-05.md) |
 | Registraire des entreprises | Transmission annuelle accusée le 3 novembre. Fiche courante **non obtenue** : le geste d'acceptation des conditions du registre public est **réservé à Matt seul**. | [Reprise du 7 décembre au soir](../suivi/REPRISE-15-ACTIONS-2026-12-07-SOIR.md) |
 | Contrôles LIVE | Portail fiscal entreprises : page d'authentification seulement (constat du 5 décembre, 22 h 52). Une tentative d'authentification d'une autre branche, le 7 décembre, a été interrompue sans session confirmée. Consigne : **aucun agent ne tente de session fiscale authentifiée**. QuickBooks connecté : compagnie « TAKATAK » sans transaction, inutilisable pour Quadro. | [Journal](JOURNAL-INTERVENTIONS.md) |
 
-**Le projet n'est pas terminé à 100 %.** Les préparations, extractions, qualifications et classements terminés ne valent ni dépôt, ni acceptation, ni paiement, ni validation comptable.
+La dernière passe a également documenté la provenance des 17 communications historiques manquantes et contrôlé 21 valeurs mises à jour dans le suivi LIVE; les 373 opérations restent inchangées. Voir la [relève complète](../suivi/REPRISE-15-ACTIONS-2026-12-08-0148.md).
+
+**Le projet n'est pas terminé à 100 %.** Les préparations, extractions, qualifications et classements terminés ne valent ni dépôt, ni acceptation, ni paiement, ni validation comptable. Le courriel de fin reste non envoyé jusqu'à vérification de tous les items, conformément à la condition explicite de Matt.
 
 ## Ce qui débloque le plus, dans l'ordre
 
