@@ -598,3 +598,24 @@ Relève 0605, état GitHub, dernier commentaire de suivi et deux journaux Drive 
 Échéance calculée du 11 décembre maintenue selon la base, prolongation du 11 janvier seulement préparée et non envoyée, aucun report accordé vérifié. Les neuf priorités restent à confronter aux nouvelles sources. Aucun envoi ni transmission, achat, dépôt, session fiscale ou acceptation REQ. Notification de fin non envoyée.
 
 — Taktak
+
+
+## 2026-12-08 06 h 44 EST — PENDANT / APRÈS : reprise demandée à 06:25
+
+Les huit écritures résiduelles ont été revalidées individuellement, sans nouveau candidat précis. Calcul de l’écart de charges reproduit exactement sur les dix-neuf postes et contre-vérifié par contributions; origine, contreparties et clôture non résolues. Les comparaisons de ventes restent distinctes, sans compensation ni ajustement présumé.
+
+Réceptions strictement après 06:05:31 et jusqu’à 06:25:08 EST : trois nouveaux courriels et leurs trois corps lus; aucune pièce jointe. Dix métadonnées Drive et neuf lectures ciblées. Aucun justificatif primaire, candidat comptable, accord QUADRO exact, réponse RQ ou report accordé identifié dans le périmètre accessible. Les OUI généraux ou d’un autre projet ne constituent pas l’accord exact requis. Une copie de vitrine commerciale est qualifiée comme observation secondaire : elle ne démontre pas les faits d’exploitation, l’occupation ou la fermeture/réouverture et ne clôt aucune condition.
+
+Section pertinente du complément RQ relue après concordance de son empreinte LIVE. Prolongation au 11 janvier seulement préparée et non envoyée, aucun report accordé vérifié. Échéance calculée du 11 décembre maintenue. Les neuf priorités sont non validées, soit zéro sur neuf; banque et ventes restent incomplètes séparément.
+
+Dix canoniques concordants; quinze conditions et dépendances contrôlées, toutes ouvertes. Les 135 cellules natives, valeurs et formats, et 90 champs CSV concordent : aucun changement ni export. Classement, préparations et analyse concurrentielle conservés, aucune ancienne recherche négative ou extraction identique répétée sans indice.
+
+Rapport privé et archive complémentaire de 17 fichiers sauvegardés; tailles, empreintes, intégrité ZIP et métadonnées LIVE vérifiées. Les notes initiales, intermédiaires et finales des deux journaux Drive sont écrites et relues exactement, avec tout l’historique préservé. [Relève 0625](../suivi/REPRISE-15-ACTIONS-2026-12-08-0625.md), PROJECT_STATUS et TASK_QUEUE publiés et relus exactement. Les pièces, montants, identifiants et liens privés restent hors du dépôt public.
+
+**373 opérations classées, vingt pistes sur vingt-huit, huit sans candidat précis et quinze actions ouvertes. Projet non complété à 100 %.**
+
+**Prochain point de réception : strictement après le 8 décembre 2026 à 06:25:08 EST.** Repartir de cette relève; avancer sur une pièce primaire affectable, une contrepartie, un relevé complet, une décision ou un accord exact, sans refaire les acquis.
+
+**Aucun envoi ni transmission. Courriel « TERMINÉ — QUADRO » NON ENVOYÉ**, conformément à l’ordre actuel et à la condition de tous les items effectivement vérifiés. Aucun achat, partage à un tiers, signature, correction administrative, dépôt, session fiscale authentifiée ou acceptation REQ.
+
+— **Taktak**
