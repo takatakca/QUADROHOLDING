@@ -570,3 +570,22 @@ Relève 0542, état GitHub, dernier commentaire de suivi et deux journaux Drive 
 Échéance calculée du 11 décembre maintenue à ce stade, aucun report accordé vérifié; prolongation du 11 janvier seulement préparée et non envoyée. Ordre actuel : ne rien envoyer ni transmettre. Aucun achat, dépôt, session fiscale ou acceptation REQ. Notification de fin non envoyée.
 
 — Taktak
+
+
+## 2026-12-08 06 h 20 EST — PENDANT / APRÈS : reprise demandée à 06:05
+
+Les huit écritures ont été revalidées individuellement, sans nouveau candidat précis. Le calcul de l’écart comptable a été reproduit exactement sur les dix-neuf postes du pont et contre-vérifié par contributions; son origine et les écritures de clôture restent non résolues. Les comparaisons de ventes restent distinctes, sans compensation ni ajustement présumé.
+
+Réceptions strictement après 05:46:07 et jusqu’à 06:05:31 EST : aucun nouveau justificatif primaire, accord exact de Matt ou report RQ accordé identifié dans le périmètre accessible. Une pièce jointe technique hors périmètre est distinguée des justificatifs attendus; les seuls ajouts du dossier d’index sont nos publications 0542.
+
+Section pertinente du brouillon RQ relue sur copie au SHA LIVE concordant : prolongation au 11 janvier seulement préparée et non envoyée, aucun report accordé vérifié; échéance calculée du 11 décembre maintenue. Neuf lignes du registre prioritaire relues et comparées au lot canonique : zéro validée sur neuf. Banque et ventes restent également incomplètes.
+
+Dix canoniques concordants; quinze conditions et dépendances revues, toutes ouvertes. Les 135 cellules natives et 90 champs CSV sont identiques, sans mutation ni export. Préparations et analyse concurrentielle conservées, aucune recherche historique identique répétée sans indice.
+
+Rapport privé et archive complémentaire de 18 fichiers sauvegardés; tailles, empreintes internes, intégrité ZIP et métadonnées LIVE vérifiées. Notes finales des deux journaux Drive écrites et relues exactement, historiques préservés. [Relève 0605](../suivi/REPRISE-15-ACTIONS-2026-12-08-0605.md), PROJECT_STATUS et TASK_QUEUE publiés et relus. Les détails et liens privés restent dans Drive.
+
+**373 opérations classées, vingt pistes sur vingt-huit, huit sans candidat précis, quinze actions ouvertes. Projet non complété à 100 %.** Prochain point de réception : **strictement après 06:05:31 EST le 8 décembre 2026**, depuis cette relève. Avancer sur une pièce primaire affectée ou une décision exacte, sans refaire les acquis.
+
+**Aucun envoi ni transmission. Courriel « TERMINÉ — QUADRO » NON ENVOYÉ**, conformément à l’ordre actuel et à la condition antérieure de tous les items vérifiés. Aucun achat, partage à un tiers, signature, correction administrative, dépôt, session fiscale authentifiée ou acceptation REQ.
+
+— **Taktak**
