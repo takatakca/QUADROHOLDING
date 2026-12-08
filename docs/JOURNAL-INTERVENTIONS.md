@@ -544,3 +544,20 @@ Notes GitHub, derniers commentaires de l’issue et deux journaux privés relus;
 Les 373 opérations classées, vingt pistes sur vingt-huit et quinze actions ouvertes sont conservées. Analyse concurrentielle acquise, reprise seulement si une nouvelle source pertinente la modifie. Échéance calculée du 11 décembre maintenue sans report confirmé. Aucun achat, envoi externe, dépôt, session fiscale ou acceptation REQ. Notification de fin conditionnée à tous les items vérifiés.
 
 — Taktak
+
+
+## 2026-12-08 05 h 57 EST — PENDANT / APRÈS : contrôle demandé à 05:42
+
+Les huit écritures ont été revalidées individuellement sur sources LIVE inchangées et nouvelles réceptions. Fenêtre strictement après 05:17:56 et jusqu’à 05:46:07 EST inclus : aucune preuve primaire, approbation exacte ou confirmation de report identifiée dans le périmètre accessible. Les ajouts du dossier d’index sont nos publications précédentes; une relève technique d’un autre projet ne fournit pas de justificatif du dossier.
+
+Les dix canoniques correspondent aux versions attendues. Quinze conditions et dépendances revues une par une, aucune clôture nouvelle. Aucun correctif préparatoire supplémentaire justifié. Les 135 cellules natives et 90 champs CSV sont identiques, sans mutation ni export. Les préparations, annexes, lot RQ et analyse concurrentielle restent acquis; aucune recherche historique identique répétée sans indice.
+
+Rapport privé et archive complémentaire de 18 fichiers sauvegardés; tailles, empreintes internes, intégrité ZIP et métadonnées LIVE des publications vérifiées. Notes finales des deux journaux Drive écrites et relues exactement, en préservant tout l’historique. La [relève 0542](../suivi/REPRISE-15-ACTIONS-2026-12-08-0542.md), PROJECT_STATUS et TASK_QUEUE sont publiés et relus. Les liens et détails privés restent dans Drive.
+
+**373 opérations classées, vingt pistes sur vingt-huit, huit sans candidat précis et quinze actions globales ouvertes. Projet non complété à 100 %.** Échéance calculée du 11 décembre maintenue; prolongation au 11 janvier seulement préparée, non envoyée, aucun report accordé vérifié. Zéro annexe prioritaire sur neuf validée.
+
+**Prochain point de réception : après 05:46:07 EST, le 8 décembre 2026.** Repartir de 0542, conserver les acquis et avancer sur une pièce primaire ou une décision exacte. Les quinze conditions et les causes individuelles figurent dans les notes de relève.
+
+**Courriel « TERMINÉ — QUADRO » NON ENVOYÉ**, selon la condition antérieure de tous les items effectivement vérifiés. Aucun achat, envoi externe, partage à un tiers, signature, correction administrative, dépôt, session fiscale authentifiée ou consentement REQ.
+
+— **Taktak**
