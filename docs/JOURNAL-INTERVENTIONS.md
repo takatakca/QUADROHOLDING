@@ -395,3 +395,16 @@ Relève faisant foi pour cette passe : [REPRISE-15-ACTIONS-2026-12-08-0148](../s
 **Aucun achat, consentement REQ, accès fiscal authentifié, envoi à un tiers, correction ou dépôt. Le projet n'est pas déclaré terminé à 100 %. Le courriel de fin reste NON ENVOYÉ tant que tous les items ne sont pas vérifiés**, selon la condition explicite de Matt. Toute transmission nécessite l'accord spécifique sur le texte, les pièces, le destinataire et le canal.
 
 — **Taktak**
+
+
+---
+
+## 2026-12-08 02:40 EST — AVANT : reprise demandée à 02 h 37
+
+Notes GitHub et deux journaux privés relus LIVE : état inchangé depuis la fin de la passe précédente, sans nouveau commentaire à cet instant. Les 373 opérations classées et les quinze actions globales ouvertes sont conservées. Aucun recalcul ni reclassement des travaux acquis.
+
+Le contrôle porte sur les seules nouvelles pièces et décisions depuis la coupure documentaire précédente, en priorité la réponse fiscale puis les rapprochements et les autres actions. Les notifications et livrables internes ne sont pas des preuves primaires. Une tâche autonome supplémentaire ne sera engagée que si une source ou une question précise la justifie.
+
+Aucun achat, acceptation REQ, session fiscale authentifiée ou envoi externe. Le courriel de fin reste conditionné à la vérification de tous les items.
+
+— Taktak
