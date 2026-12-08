@@ -455,3 +455,14 @@ Complément unique de réception jusqu’à 03:40:33 EST : aucune nouvelle preuv
 Aucun achat, envoi externe, partage à un tiers, correction, dépôt, session fiscale authentifiée ou consentement REQ. Projet non complété à 100 %; courriel de fin non envoyé selon la condition explicite de vérification de tous les items. La prochaine reprise doit intégrer de nouvelles pièces ou décisions exactes, sans recommencer les contrôles déjà acquis.
 
 — Taktak
+
+
+## 2026-12-08 04 h 11 EST — AVANT : reprise demandée à 04:06
+
+Notes GitHub et Drive relues LIVE, puis états canoniques vérifiés. Base conservée : 373 opérations classées, quinze actions ouvertes, vingt pistes documentaires et huit écritures sans candidat. Aucun changement de comptabilité ou de validation d’action à ce stade.
+
+Travail borné : nouvelles réceptions depuis la dernière borne, sources primaires non encore examinées pour les huit écritures, revue des conditions et champs préparatoires sur les faits déjà acquis. Les matrices, annexes et analyse concurrentielle existantes ne sont pas refaites.
+
+Le message de Matt de 04:06 change le sujet exact de notification en « TERMINÉ — QUADRO ». La condition explicite antérieure de tous les items vérifiés avant envoi n’est pas levée. Aucun achat, envoi, dépôt, session fiscale ou acceptation REQ.
+
+— Taktak
