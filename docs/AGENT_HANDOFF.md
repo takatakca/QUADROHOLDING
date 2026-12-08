@@ -1,6 +1,6 @@
 # QUADROHOLDING — Relève des agents
 
-**Mise à jour : 8 décembre 2026, 01 h 57, heure de Montréal — signé Taktak.**
+**Mise à jour : 8 décembre 2026, 04 h 12, heure de Montréal — signé Taktak.**
 
 ## Ordre de lecture pour reprendre
 
@@ -30,7 +30,7 @@
 
 Mettre à jour PROJECT_STATUS et TASK_QUEUE si l'état change, écrire l'entrée APRÈS du journal, commenter l'issue nº 7 et déposer la note Drive.
 
-**Règle spécifique de la reprise unifiée QUADRO :** le courriel à l'adresse indiquée par Taktak porte exactement le sujet « TERMINÉ — QUADRO — Reprise du dossier ». Il reste **non envoyé tant que chaque item n'est pas effectivement vérifié**. Une fin de passe avec des dépendances ouvertes ne remplit pas cette condition. Le corps, lorsque la condition sera remplie, indiquera les faits vérifiés et le reste éventuel. Cette règle reprend les instructions explicites du fil de reprise et la [relève vérifiée du 8 décembre](../suivi/REPRISE-15-ACTIONS-2026-12-08-0026.md); elle précise, pour ce dossier, la règle générale de notification de fin de passe. Aucun changement d'état à 100 % ne peut être déduit de l'envoi d'un message.
+**Règle spécifique de la reprise unifiée QUADRO :** le courriel à l'adresse indiquée par Taktak porte exactement le sujet « TERMINÉ — QUADRO », conformément au message de Matt du 8 décembre à 04:06 EST. Ce message remplace le sujet des reprises antérieures; les anciens rapports restent historiques. Il reste **non envoyé tant que chaque item n'est pas effectivement vérifié**. Une fin de passe avec des dépendances ouvertes ne remplit pas cette condition. Le corps, lorsque la condition sera remplie, indiquera les faits vérifiés et le reste éventuel. Cette règle reprend les instructions explicites du fil de reprise et la [relève vérifiée du 8 décembre](../suivi/REPRISE-15-ACTIONS-2026-12-08-0026.md); elle précise, pour ce dossier, la règle générale de notification de fin de passe. Aucun changement d'état à 100 % ne peut être déduit de l'envoi d'un message.
 
 La restriction REQ reste entière : aucune case cochée, aucune nouvelle demande de consentement, aucun accès au dossier individuel par détour. Les accès Drive de la reprise unifiée fonctionnent; un blocage signalé par une autre branche ne vaut que pour cette branche.
 
