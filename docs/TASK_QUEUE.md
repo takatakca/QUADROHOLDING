@@ -1,25 +1,25 @@
 # QUADROHOLDING — File des tâches
 
-**Mise à jour : 8 décembre 2026, 03 h 39, heure de Montréal — signé Taktak.**
+**Mise à jour : 8 décembre 2026, 04 h 32, heure de Montréal — signé Taktak.**
 Version publique et assainie. La version détaillée (sources, pièces, conditions de clôture) est le suivi privé des quinze actions dans Google Drive. Ne rien reprendre qui y est marqué acquis.
 
 Légende : **Dépend de** = ce qui doit arriver avant que l'action avance. « Matt » = accord ou geste du propriétaire. Aucune action ne comporte d'achat.
 
-Dernière relève vérifiée : [reprise du 8 décembre demandée à 03 h 16](../suivi/REPRISE-15-ACTIONS-2026-12-08-0316.md). Les huit recherches sont terminées sans nouveau candidat; vingt pistes et huit résiduelles restent le statut du pont. Le brouillon unique est actualisé, ses quatre annexes inchangées, et le lot RQ interne est assemblé. Quatre valeurs LIVE sont relues; aucune des quinze actions globales n’est clôturée.
+Dernière relève vérifiée : [reprise du 8 décembre demandée à 04 h 06](../suivi/REPRISE-15-ACTIONS-2026-12-08-0406.md). Le brouillon de clarification RQ est corrigé en place conformément aux notes; la demande explicite de report reste non approuvée et non envoyée. Les huit écritures sont re-vérifiées sans nouveau candidat; vingt pistes et huit résiduelles sont conservées. Le brouillon comptable unique, ses quatre annexes et le lot RQ interne restent acquis. Les 135 cellules LIVE et 90 champs du CSV concordent sans mutation; aucune des quinze actions globales n’est clôturée.
 
 ## Quinze actions administratives ouvertes
 
 | Nº | Action | Prochaine étape | Dépend de |
 |---|---|---|---|
-| 1 | Réponse à une demande de Revenu Québec visant un établissement (**priorité, échéance du 11 décembre 2026**) | Revoir le lot interne assemblé (quatre PDF historiques et projet inchangé). Décision de Matt : demande de report déjà rédigée (au 11 janvier 2027, non accordée) ou réponse avec les pièces disponibles; puis recevoir et contrôler les pièces selon le [dossier de contrôle](../suivi/DOSSIER-CONTROLE-TPS-TVQ-2026-12-07.md) (0 annexe prioritaire sur 9 validée) | Pièces de l'entreprise et de tiers; **oui de Matt** sur le texte final, les pièces, le destinataire et le canal |
+| 1 | Réponse à une demande de Revenu Québec visant un établissement (**priorité, échéance du 11 décembre 2026**) | Revoir le lot interne assemblé (quatre PDF historiques et projet inchangé). Décision de Matt : texte de clarification/report corrigé (demande explicite au 11 janvier 2027, confirmation écrite et canal sécurisé, non accordée) ou réponse avec les pièces disponibles; puis recevoir et contrôler les pièces selon le [dossier de contrôle](../suivi/DOSSIER-CONTROLE-TPS-TVQ-2026-12-07.md) (0 annexe prioritaire sur 9 validée) | Pièces de l'entreprise et de tiers; **oui de Matt** sur le texte final, les pièces, le destinataire et le canal |
 | 2 | Autres communications de Revenu Québec | Utiliser la nouvelle matrice de provenance des 17 originaux manquants; obtenir les originaux, les quatre captures complètes et les réponses par compte | Consultation par le représentant habilité |
 | 3 | Adresse de correspondance de l'impôt des sociétés | Confirmer l'adresse courante et le sort du courrier retourné | Représentant habilité; aucun changement sans oui de Matt |
-| 4 | T2 / CO-17 et rapprochements 2024–2026 | Conserver les 42 références et le pont des 28 écritures (20 pistes, 8 sans candidat); utiliser le brouillon unique actualisé après recherche des huit JE et comparaison des versions, avec ses quatre annexes inchangées, pour la revue de Matt; résoudre attributions, écarts, banque, balance finale, clôture et frais | Comptable et pièces bancaires; **envoi au comptable : oui de Matt** |
+| 4 | T2 / CO-17 et rapprochements 2024–2026 | Conserver les 42 références et le pont des 28 écritures (20 pistes, 8 sans candidat); conserver les nouvelles recherches fournisseur/contreparties documentées et utiliser le brouillon unique avec ses quatre annexes inchangées, pour la revue de Matt; résoudre attributions, écarts, banque, balance finale, clôture et frais | Comptable et pièces bancaires; **envoi au comptable : oui de Matt** |
 | 5 | Deux dossiers BMBD | Vérifier accusés et paramètres avant toute démarche; aucune réinscription en double | Consultation du suivi par le représentant habilité; oui de Matt par dossier |
 | 6 | 35 noms hors restauration | Établir activité réelle, entité, livres et signataire, nom par nom; trois nouvelles pistes sont qualifiées sans combler la description individuelle manquante | Faits fournis par Matt |
 | 7 | Registraire des entreprises | Consulter la fiche publique courante et la comparer à la grille préparée | **Geste de Matt lui-même** : acceptation des conditions du registre public (aucun agent ne coche ni ne redemande) |
 | 8 | ARC — retenues sur la paie | Confirmer le compte, les paramètres et les périodes avec les preuves de paie | Pièces de paie; représentant habilité |
-| 9 | CNESST employeur | Obtenir la décision et rapprocher la chronologie des salaires | Décision de l'organisme |
+| 9 | CNESST employeur | Obtenir la décision, l’unité/taux et les paramètres acceptés; rapprocher la chronologie des salaires | Décision de l'organisme |
 | 10 | Établissement d'Hochelaga | Établir la situation réelle (fermeture, onboarding, réouverture) sans déduction | Faits fournis par Matt |
 | 11 | PME MTL | Confirmer projet, bénéficiaire et lieu | Décision de Matt; tout contact externe : oui de Matt |
 | 12 | GCRA / import-export | Vérifier accès, entité, produits et opérations réelles | Faits fournis par Matt |
@@ -27,7 +27,7 @@ Dernière relève vérifiée : [reprise du 8 décembre demandée à 03 h 16](../
 | 14 | Services Québec | Rapprocher salariés, employeurs, contrats, heures et salaires réels | Données du bon employeur |
 | 15 | Emplois d'été Canada 2027 | Chercher seulement la preuve d'un dépôt antérieur à la fermeture de l'appel | Aucune nouvelle demande rétroactive |
 
-Le courriel de fin reste **non envoyé** tant que tous les items ne sont pas vérifiés. Aucun envoi externe, dépôt ou correction sans accord de Matt sur l'item exact.
+Le courriel de fin au nouveau sujet **« TERMINÉ — QUADRO »** reste **non envoyé** tant que tous les items ne sont pas vérifiés. Aucun envoi externe, dépôt ou correction sans accord de Matt sur l'item exact.
 
 ## Tâches du dépôt
 
