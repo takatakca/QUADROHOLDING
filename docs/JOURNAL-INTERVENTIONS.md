@@ -440,3 +440,18 @@ Travail autorisé : rechercher les sources précises des huit écritures résidu
 Aucun achat, envoi externe, dépôt, session fiscale authentifiée ni consentement REQ. Notification de clôture retenue tant que ses conditions ne sont pas réunies. Les acquis et analyses déjà vérifiés ne sont pas refaits.
 
 — Taktak
+
+
+## 2026-12-08 03 h 51 EST — PENDANT / APRÈS : reprise ciblée demandée à 03:16
+
+Les notes LIVE ont été relues avant reprise. Les huit recherches résiduelles sont terminées sans nouveau candidat suffisamment étayé; le pont conserve vingt pistes et huit écritures sans candidat. La comparaison des versions sources confirme toutes les cellules communes identiques; les seules lignes supplémentaires étaient déjà exclues. Aucune nouvelle clôture comptable ou attribution de paiement.
+
+Le brouillon unique est actualisé en place pour revue de Matt, avec ses quatre annexes strictement inchangées. Un lot RQ de revue interne regroupe quatre PDF historiques et le projet inchangé, avec les conditions restant à satisfaire. Les neuf annexes prioritaires ne sont pas validées; les pièces de banque et ventes demeurent partielles. L’échéance calculée du 11 décembre reste sans report accordé vérifié.
+
+Quatre valeurs du suivi LIVE sont modifiées et relues sur 135 cellules; 131 sont inchangées, aucune erreur. L’export comparé conserve les autres valeurs, les formats et dimensions, les six onglets et le registre. Les 373 opérations classées sont préservées; les quinze actions globales restent ouvertes. Les pièces privées sont publiées avec leurs empreintes et tailles contrôlées; le paquet de preuves comprend 72 fichiers. Aucune donnée privée n’est ajoutée ici.
+
+Complément unique de réception jusqu’à 03:40:33 EST : aucune nouvelle preuve pertinente ou autorisation spécifique identifiée dans le compte et les périmètres examinés. Les notes de fin sont écrites dans le journal central et le journal TPS de Drive, en plus de GitHub. Voir la [relève complète](../suivi/REPRISE-15-ACTIONS-2026-12-08-0316.md), PROJECT_STATUS et TASK_QUEUE relus.
+
+Aucun achat, envoi externe, partage à un tiers, correction, dépôt, session fiscale authentifiée ou consentement REQ. Projet non complété à 100 %; courriel de fin non envoyé selon la condition explicite de vérification de tous les items. La prochaine reprise doit intégrer de nouvelles pièces ou décisions exactes, sans recommencer les contrôles déjà acquis.
+
+— Taktak
