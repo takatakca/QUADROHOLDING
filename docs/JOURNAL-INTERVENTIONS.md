@@ -378,3 +378,20 @@ PENDANT : les recherches de provenance RQ/assurance sont approfondies sans porta
 Aucun achat, consentement REQ, accès fiscal authentifié, contact/envoi externe ou dépôt. La relève finale indiquera les pièces nouvellement qualifiées, les limites et les blocages action par action. Les dépendances au propriétaire restent mises à part.
 
 — Taktak
+
+
+---
+
+## 2026-12-08 02:30 EST — APRÈS : reprise commencée à 01 h 48
+
+Les quinze actions ont été reprises depuis le dernier état vérifié. **373 opérations classées préservées; quinze actions globales toujours ouvertes.** Les nouveaux travaux documentaires sont terminés et intégrés : provenance des communications historiques et d'une piste d'assurance; matrice des dix-sept originaux manquants; pont de vingt-huit écritures d'équipement avec pistes qualifiées et limites; comparaison supplémentaire des ventes; distinction de contextes bancaires; trois pistes administratives supplémentaires qualifiées. Aucune piste documentaire n'est transformée en paiement, attribution comptable ou décision administrative.
+
+**Suivi LIVE vérifié :** vingt et une valeurs mises à jour; cent vingt-huit cellules relues, cent sept voisines préservées, aucune erreur. L'export conserve les six onglets, les formules, les dimensions et le registre classé. L'état canonique et la note comptable gardent leurs identifiants privés; les nouveaux rapports et le paquet de preuves sont sauvegardés et leur intégrité vérifiée. Les notes finales complètes sont ajoutées dans les deux journaux privés, en complément des notes de début et d'avancement.
+
+Relève faisant foi pour cette passe : [REPRISE-15-ACTIONS-2026-12-08-0148](../suivi/REPRISE-15-ACTIONS-2026-12-08-0148.md). Les fichiers PROJECT_STATUS, TASK_QUEUE, AGENT_HANDOFF et DECISIONS sont alignés et relus. L'analyse d'un concurrent commercial direct, déjà terminée lors de la passe précédente, reste acquise.
+
+**Blocages maintenus :** pièces exhaustives de la réponse prioritaire; originaux et traitement des communications; balance ajustée, justificatifs et banque; paramètres d'exploitation, preuves de paie et décisions des organismes; fiche courante du registre après le geste réservé au propriétaire. La relève détaille la condition de clôture de chacune des quinze actions. Priorité conservée : réponse fiscale avant l'échéance calculée du 11 décembre, sans report accordé vérifié.
+
+**Aucun achat, consentement REQ, accès fiscal authentifié, envoi à un tiers, correction ou dépôt. Le projet n'est pas déclaré terminé à 100 %. Le courriel de fin reste NON ENVOYÉ tant que tous les items ne sont pas vérifiés**, selon la condition explicite de Matt. Toute transmission nécessite l'accord spécifique sur le texte, les pièces, le destinataire et le canal.
+
+— **Taktak**
