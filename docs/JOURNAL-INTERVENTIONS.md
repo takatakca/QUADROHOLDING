@@ -520,3 +520,18 @@ Notes GitHub et deux journaux privés relus; base 0455 conservée. Revalidation 
 373 opérations classées, vingt pistes sur vingt-huit, huit résiduelles et quinze actions globales ouvertes restent la base vérifiée. Échéance calculée du 11 décembre maintenue sans report confirmé. Aucun achat, envoi externe, dépôt, session fiscale ou acceptation REQ. Notification de fin toujours conditionnée à tous les items vérifiés.
 
 — Taktak
+
+
+## 2026-12-08 05 h 28 EST — PENDANT / APRÈS : contrôle demandé à 05:17
+
+Les huit écritures ont été revalidées une par une sur sources LIVE inchangées et nouvelles réceptions. Fenêtre unique 04:55:25–05:17:56 EST : aucune preuve primaire, approbation exacte de Matt ou confirmation de report identifiée dans le périmètre accessible. Chaque cause demeure ouverte, sans nouvelle recherche historique identique ou extraction sans indice.
+
+Les dix canoniques contrôlés concordent avec les versions attendues. Quinze conditions de clôture revues, aucune satisfaite par un nouvel élément. Aucun correctif préparatoire supplémentaire justifié. Les 135 cellules natives et 90 champs CSV concordent; aucune mutation du suivi, aucun nouvel export. Les préparations, annexes, lot RQ et analyse concurrentielle restent acquis.
+
+Rapport privé et archive de 19 fichiers sauvegardés; tailles, empreintes internes, intégrité ZIP et métadonnées LIVE vérifiées. Notes finales du journal central et du journal TPS de Drive écrites et relues, historiques préservés. [Relève 0517](../suivi/REPRISE-15-ACTIONS-2026-12-08-0517.md), PROJECT_STATUS et TASK_QUEUE publiés et relus; détails privés conservés dans Drive.
+
+**373 opérations classées; vingt pistes sur vingt-huit; huit sans candidat; quinze actions globales ouvertes. Projet non complété à 100 %.** Échéance calculée du 11 décembre maintenue; prolongation au 11 janvier seulement préparée, non envoyée et non accordée. Prochain contrôle des réceptions après 05:17:56 EST, sur de nouvelles pièces ou décisions exactes.
+
+**Courriel « TERMINÉ — QUADRO » NON ENVOYÉ** selon la condition antérieure de tous les items effectivement vérifiés. Aucun achat, envoi externe, partage à un tiers, correction administrative, dépôt, session fiscale authentifiée ou consentement REQ.
+
+— **Taktak**
