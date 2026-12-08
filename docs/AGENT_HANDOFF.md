@@ -28,6 +28,10 @@
 
 ## Fin de passe
 
-Mettre à jour PROJECT_STATUS et TASK_QUEUE si l'état change, écrire l'entrée APRÈS du journal, commenter l'issue nº 7, déposer la note Drive. Quand la passe est terminée, envoyer le courriel « TERMINÉ — QUADROHOLDING » à l'adresse indiquée par Taktak, avec ce qui est fait et vérifié et ce qui reste; le sujet signale la fin de la passe, le corps dit honnêtement si le projet est terminé ou non.
+Mettre à jour PROJECT_STATUS et TASK_QUEUE si l'état change, écrire l'entrée APRÈS du journal, commenter l'issue nº 7 et déposer la note Drive.
+
+**Règle spécifique de la reprise unifiée QUADRO :** le courriel à l'adresse indiquée par Taktak porte exactement le sujet « TERMINÉ — QUADRO — Reprise du dossier ». Il reste **non envoyé tant que chaque item n'est pas effectivement vérifié**. Une fin de passe avec des dépendances ouvertes ne remplit pas cette condition. Le corps, lorsque la condition sera remplie, indiquera les faits vérifiés et le reste éventuel. Cette règle reprend les instructions explicites du fil de reprise et la [relève vérifiée du 8 décembre](../suivi/REPRISE-15-ACTIONS-2026-12-08-0026.md); elle précise, pour ce dossier, la règle générale de notification de fin de passe. Aucun changement d'état à 100 % ne peut être déduit de l'envoi d'un message.
+
+La restriction REQ reste entière : aucune case cochée, aucune nouvelle demande de consentement, aucun accès au dossier individuel par détour. Les accès Drive de la reprise unifiée fonctionnent; un blocage signalé par une autre branche ne vaut que pour cette branche.
 
 — Taktak
