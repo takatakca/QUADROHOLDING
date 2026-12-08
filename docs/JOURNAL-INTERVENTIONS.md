@@ -628,3 +628,10 @@ Relève 0625, état, décisions et instructions GitHub, dernier commentaire de s
 Échéance calculée du 11 décembre maintenue selon la base; prolongation au 11 janvier seulement préparée et non envoyée, aucun report accordé vérifié. Les neuf priorités restent à confronter aux nouvelles sources. Aucun envoi, transmission, achat, dépôt, session fiscale ou acceptation REQ. Notification de fin non envoyée tant que tous les items ne sont pas effectivement vérifiés.
 
 — Taktak
+
+
+## 2026-12-08 13 h 56 – 14 h 05 EST — Paquet des neuf annexes prioritaires RQ
+
+AVANT : notes GitHub et Drive relues (jusqu'à la reprise 1349). PENDANT : chaque annexe confrontée à la lettre originale et aux sources déjà qualifiées; paquet privé nommé et ordonné créé dans Drive (bordereau, copies des pièces existantes, textes A03/A13/A14, fiches de manque A05/A07/A08/A10/A11/A12, projet de lettre, option de délai). APRÈS : 0/9 déposable telle quelle, 3 textes prêts sous confirmation, 6 pièces primaires manquantes. Détail : [suivi du paquet](../suivi/ANNEXES-RQ-PAQUET-2026-12-08-1356.md). Aucun envoi à un organisme.
+
+— Taktak
