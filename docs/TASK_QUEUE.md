@@ -1,11 +1,11 @@
 # QUADROHOLDING — File des tâches
 
-**Mise à jour : 8 décembre 2026, 06 h 17, heure de Montréal — signé Taktak.**
+**Mise à jour : 8 décembre 2026, 06 h 41, heure de Montréal — signé Taktak.**
 Version publique et assainie. La version détaillée (sources, pièces, conditions de clôture) est le suivi privé des quinze actions dans Google Drive. Ne rien reprendre qui y est marqué acquis.
 
 Légende : **Dépend de** = ce qui doit arriver avant que l'action avance. « Matt » = accord ou geste du propriétaire. Aucune action ne comporte d'achat.
 
-Dernier contrôle vérifié : [reprise du 8 décembre demandée à 06 h 05](../suivi/REPRISE-15-ACTIONS-2026-12-08-0605.md). Huit écritures et quinze conditions revalidées; aucun candidat ni clôture supplémentaire. Calcul exact de l’écart sur dix-neuf postes, origine non résolue. Neuf priorités RQ non validées, banque et ventes également incomplètes. Réceptions après 05:46:07 et jusqu’à 06:05:31 EST, sans justificatif primaire ni accord exact identifié dans le périmètre. Dix canoniques, 135 cellules natives et 90 champs CSV concordants, sans mutation ni export. Préparations et analyse concurrentielle conservées. Rapport privé et archive complémentaire de 18 fichiers sauvegardés et contrôlés. Aucun envoi ni transmission.
+Dernier contrôle vérifié : [reprise du 8 décembre demandée à 06 h 25](../suivi/REPRISE-15-ACTIONS-2026-12-08-0625.md). Huit écritures et quinze conditions revalidées; aucun candidat ni clôture supplémentaire. Calcul exact de l’écart sur dix-neuf postes, origine non résolue. Neuf priorités RQ non validées; banque et ventes incomplètes séparément. Réceptions strictement après 06:05:31 et jusqu’à 06:25:08 EST : trois corps de courriels et neuf lectures ciblées Drive, aucun justificatif primaire ou accord QUADRO exact identifié dans le périmètre. Une copie commerciale reste secondaire et ne clôt pas Hochelaga. Dix canoniques, 135 cellules natives et 90 champs CSV concordants; aucun changement ni export. Préparations et analyse concurrentielle conservées. Rapport privé et archive complémentaire de 17 fichiers sauvegardés et contrôlés. Aucun envoi ni transmission.
 
 ## Quinze actions administratives ouvertes
 
