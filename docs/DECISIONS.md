@@ -20,6 +20,8 @@ Registre des décisions qui encadrent le dossier, avec leur source. Les décisio
 | 2026-12-07 | L'échéance du 11 décembre est maintenue tant qu'aucun report n'est confirmé par écrit par l'organisme | [Dossier de contrôle](../suivi/DOSSIER-CONTROLE-TPS-TVQ-2026-12-07.md) |
 | 2026-12-07 | Fin de passe signalée par le courriel « TERMINÉ — [projet] » à l'adresse indiquée par Taktak, avec le fait, le vérifié et le reste | Directive de Matt du 7 décembre |
 
+| 2026-12-08 — clarification de portée | Pour la reprise unifiée QUADRO, le sujet exact est « TERMINÉ — QUADRO — Reprise du dossier »; ne pas envoyer tant que tous les items ne sont pas effectivement vérifiés. Les instructions explicites de ce fil prévalent sur la règle générale de fin de passe ci-dessus. | Instructions du fil de reprise des 7 et 8 décembre; [relève vérifiée du 8 décembre](../suivi/REPRISE-15-ACTIONS-2026-12-08-0026.md) |
+
 ## Décisions en attente (réservées au propriétaire)
 
 | Sujet | Options | Remarque |
