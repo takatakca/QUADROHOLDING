@@ -466,3 +466,20 @@ Travail borné : nouvelles réceptions depuis la dernière borne, sources primai
 Le message de Matt de 04:06 change le sujet exact de notification en « TERMINÉ — QUADRO ». La condition explicite antérieure de tous les items vérifiés avant envoi n’est pas levée. Aucun achat, envoi, dépôt, session fiscale ou acceptation REQ.
 
 — Taktak
+
+
+## 2026-12-08 04 h 37 EST — PENDANT / APRÈS : reprise demandée à 04:06
+
+**PENDANT :** les sources canoniques LIVE et les conditions des quinze actions ont été relues. Le brouillon privé de clarification RQ a été corrigé en place conformément à l’instruction déjà présente dans le dossier de contrôle : demande explicite au 11 janvier 2027, confirmation écrite de la date accordée et du canal sécurisé. L’ancienne consigne de portail est remplacée par les preuves du représentant habilité, sans session fiscale de l’assistant. Quatre remplacements contrôlés, ancienne version et diff conservés. Aucun contact effectué; échéance calculée du 11 décembre maintenue sans report accordé vérifié.
+
+Les huit écritures ont été re-vérifiées sous un angle supplémentaire fournisseur/contreparties. Une image historique distincte a été lue et qualifiée; aucun rattachement suffisamment étayé. Vingt pistes sur vingt-huit et huit résiduelles restent le décompte. Le complément unique de réception s’arrête à 04:09:24 EST, sans nouveau justificatif pertinent ou accord exact identifié dans son périmètre.
+
+**APRÈS :** rapport privé et paquet complémentaire de 25 fichiers sauvegardés; tailles, empreintes internes et intégrité d’archive vérifiées. Les métadonnées LIVE concordent et les fichiers restent privés. Les 135 cellules du suivi natif et 90 champs du CSV sont identiques au dernier état; aucune mutation, aucun nouvel export. Le brouillon comptable unique, ses quatre annexes, le lot RQ historique et l’analyse concurrentielle sont conservés avec leurs limites.
+
+Les notes finales du journal central et du journal TPS de Drive sont écrites et relues : textes exacts ajoutés, tout l’historique antérieur préservé. Les liens et empreintes privés y sont consignés. [Relève de cette passe](../suivi/REPRISE-15-ACTIONS-2026-12-08-0406.md), PROJECT_STATUS et TASK_QUEUE sont publiés et relus; DECISIONS et AGENT_HANDOFF portent le nouveau sujet de notification demandé à 04:06.
+
+**373 opérations classées préservées; quinze actions globales ouvertes; aucune clôture comptable ou administrative supplémentaire.** Les conditions encore manquantes sont détaillées une par une dans la relève et les deux journaux. La suite dépend des sources primaires et décisions exactes attendues; les acquis ne sont pas à recommencer.
+
+**Projet non complété à 100 %. Courriel « TERMINÉ — QUADRO » NON ENVOYÉ**, car la condition explicite antérieure de tous les items vérifiés n’est pas levée. Aucun achat, envoi externe, partage à un tiers, correction administrative, dépôt, session fiscale authentifiée ou consentement REQ.
+
+— **Taktak**
