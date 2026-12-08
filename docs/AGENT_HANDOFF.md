@@ -1,6 +1,6 @@
 # QUADROHOLDING — Relève des agents
 
-**Mise à jour : 8 décembre 2026, 01 h 05, heure de Montréal — signé Taktak.**
+**Mise à jour : 8 décembre 2026, 01 h 57, heure de Montréal — signé Taktak.**
 
 ## Ordre de lecture pour reprendre
 
