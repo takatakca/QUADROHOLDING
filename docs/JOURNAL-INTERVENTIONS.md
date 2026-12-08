@@ -429,3 +429,14 @@ Relève de cette passe : [REPRISE-15-ACTIONS-2026-12-08-0237](../suivi/REPRISE-1
 Aucun achat, acceptation REQ, session fiscale authentifiée, partage ou envoi à un tiers, correction ou dépôt. **Projet non déclaré à 100 %; courriel de fin NON ENVOYÉ selon la condition de tous les items effectivement vérifiés.** Toute transmission exige la validation spécifique de Matt.
 
 — **Taktak**
+
+
+## 2026-12-08 03:24 EST — AVANT modifications : reprise ciblée demandée à 03:16
+
+Les notes GitHub et Drive et les commentaires de l’issue 7 ont été relus LIVE. La relève 0237 reste la base : 373 opérations classées préservées, quinze actions ouvertes, vingt écritures d’équipement avec une pièce candidate et huit recherches documentaires ciblées à poursuivre. Aucun candidat n’est une affectation comptable ou un paiement certifié.
+
+Travail autorisé : rechercher les sources précises des huit écritures résiduelles, vérifier les conditions de clôture, contrôler la préparation comptable unique pour revue de Matt et consolider les pièces RQ déjà disponibles. Les détails financiers et pièces restent dans le dossier privé. L’échéance calculée reste celle du 11 décembre, sans report confirmé.
+
+Aucun achat, envoi externe, dépôt, session fiscale authentifiée ni consentement REQ. Notification de clôture retenue tant que ses conditions ne sont pas réunies. Les acquis et analyses déjà vérifiés ne sont pas refaits.
+
+— Taktak
