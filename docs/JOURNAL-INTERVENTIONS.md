@@ -365,3 +365,16 @@ Les livrables privés déjà sauvegardés sont conservés. Le dossier fiscal res
 - APRÈS : voir l'entrée de fin de cette passe, écrite après fusion et relecture sur main.
 
 — Signé : Taktak, 2026-12-08, heure de Montréal.
+
+
+---
+
+## 2026-12-08 — AVANT / PENDANT : reprise commencée à 01 h 48 EST
+
+AVANT : les journaux privés central et TPS/TVQ, la relève précédente et l’issue nº 7 ont été relus LIVE. Les 373 opérations classées, les quinze actions ouvertes et les travaux documentaires acquis sont conservés. Les fichiers standard ont été retrouvés sous docs/ et relus.
+
+PENDANT : les recherches de provenance RQ/assurance sont approfondies sans portail fiscal; les nouvelles pistes d’équipement sont rapprochées aux écritures existantes, sans validation comptable. Les notes privées et l’issue nº 7 portent les entrées de début et d’avancement. Une précision des règles de notification a été écrite et relue dans AGENT_HANDOFF et DECISIONS : pour cette reprise unifiée, sujet exact « TERMINÉ — QUADRO — Reprise du dossier », envoi retenu tant que chaque item n’est pas vérifié. Aucun montant ni lien privé n’est recopié dans ce dépôt public.
+
+Aucun achat, consentement REQ, accès fiscal authentifié, contact/envoi externe ou dépôt. La relève finale indiquera les pièces nouvellement qualifiées, les limites et les blocages action par action. Les dépendances au propriétaire restent mises à part.
+
+— Taktak
