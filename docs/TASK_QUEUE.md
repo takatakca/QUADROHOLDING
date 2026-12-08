@@ -1,11 +1,11 @@
 # QUADROHOLDING — File des tâches
 
-**Mise à jour : 8 décembre 2026, 05 h 26, heure de Montréal — signé Taktak.**
+**Mise à jour : 8 décembre 2026, 05 h 54, heure de Montréal — signé Taktak.**
 Version publique et assainie. La version détaillée (sources, pièces, conditions de clôture) est le suivi privé des quinze actions dans Google Drive. Ne rien reprendre qui y est marqué acquis.
 
 Légende : **Dépend de** = ce qui doit arriver avant que l'action avance. « Matt » = accord ou geste du propriétaire. Aucune action ne comporte d'achat.
 
-Dernier contrôle vérifié : [reprise du 8 décembre demandée à 05 h 17](../suivi/REPRISE-15-ACTIONS-2026-12-08-0517.md). Huit écritures et quinze conditions revalidées; aucun candidat ou clôture supplémentaire. Réceptions nouvelles contrôlées jusqu’à 05:17:56 EST, sans justificatif primaire ni accord exact identifié dans le périmètre. Dix canoniques concordants. Les 135 cellules natives et 90 champs CSV sont inchangés, sans mutation ou export. Les préparations déjà corrigées restent acquises; aucun correctif supplémentaire justifié.
+Dernier contrôle vérifié : [reprise du 8 décembre demandée à 05 h 42](../suivi/REPRISE-15-ACTIONS-2026-12-08-0542.md). Huit écritures et quinze conditions revalidées; aucun candidat ni clôture supplémentaire. Réceptions nouvelles après 05:17:56 et jusqu’à 05:46:07 EST, sans justificatif primaire ni accord exact identifié dans le périmètre. Dix canoniques concordants. Les 135 cellules natives et 90 champs CSV sont inchangés, sans mutation ou export. Les préparations et l’analyse concurrentielle restent acquises; aucun correctif supplémentaire justifié. Rapport privé et archive complémentaire de 18 fichiers sauvegardés et contrôlés.
 
 ## Quinze actions administratives ouvertes
 
