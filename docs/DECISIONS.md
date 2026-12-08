@@ -1,6 +1,6 @@
 # QUADROHOLDING — Décisions
 
-**Mise à jour : 8 décembre 2026, 01 h 57, heure de Montréal — signé Taktak.**
+**Mise à jour : 8 décembre 2026, 04 h 12, heure de Montréal — signé Taktak.**
 Registre des décisions qui encadrent le dossier, avec leur source. Les décisions de Matt ne sont pas rouvertes par les agents.
 
 ## Décisions en vigueur
@@ -19,7 +19,8 @@ Registre des décisions qui encadrent le dossier, avec leur source. Les décisio
 | 2026-12-07 | L'acceptation des conditions du registre public REQ est un geste de Matt seul : aucun agent ne coche, ne redemande ni ne cherche la fiche par détour | [Reprise du 7 décembre au soir](../suivi/REPRISE-15-ACTIONS-2026-12-07-SOIR.md) |
 | 2026-12-07 | L'échéance du 11 décembre est maintenue tant qu'aucun report n'est confirmé par écrit par l'organisme | [Dossier de contrôle](../suivi/DOSSIER-CONTROLE-TPS-TVQ-2026-12-07.md) |
 | 2026-12-07 | Fin de passe signalée par le courriel « TERMINÉ — [projet] » à l'adresse indiquée par Taktak, avec le fait, le vérifié et le reste | Directive de Matt du 7 décembre | 
-| 2026-12-08 — clarification de portée | Pour la reprise unifiée QUADRO, le sujet exact est « TERMINÉ — QUADRO — Reprise du dossier »; ne pas envoyer tant que tous les items ne sont pas effectivement vérifiés. Les instructions explicites de ce fil prévalent sur la règle générale de fin de passe ci-dessus. | Instructions du fil de reprise des 7 et 8 décembre; [relève vérifiée du 8 décembre](../suivi/REPRISE-15-ACTIONS-2026-12-08-0026.md) |
+| 2026-12-08 — clarification antérieure à 04:06 | La consigne des reprises précédentes employait le sujet « TERMINÉ — QUADRO — Reprise du dossier » et interdisait l’envoi tant que tous les items n’étaient pas effectivement vérifiés. Ce sujet est remplacé par la consigne de 04:06 ci-dessous; la condition de vérification reste applicable. | Instructions du fil de reprise des 7 et 8 décembre; [relève vérifiée du 8 décembre](../suivi/REPRISE-15-ACTIONS-2026-12-08-0026.md) |
+| 2026-12-08, 04:06 EST | Nouveau sujet exact de notification : « TERMINÉ — QUADRO », à l’adresse indiquée par Taktak, avec le fait vérifié et le reste. Le message ne lève pas la condition explicite antérieure de vérification de tous les items avant envoi; une fin de passe seule ne clôture pas le dossier. | Message de Matt de 04:06 dans le fil de reprise QUADRO |
 
 ## Décisions en attente (réservées au propriétaire)
 
