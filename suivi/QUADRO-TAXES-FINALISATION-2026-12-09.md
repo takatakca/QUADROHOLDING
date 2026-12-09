@@ -21,3 +21,10 @@ Concurrent direct examiné : [Georges Haddad CPA inc. — TPS/TVQ](https://hadda
 Aucune déclaration fiscale ne doit être considérée comme produite sans accusé officiel. Le dossier demeure ouvert. Aucun courriel de clôture envoyé.
 
 — Taktak
+
+
+## Reprise du 9 décembre, 16 h 37 EST
+- Onglets accessibles contrôlés : aucune session fiscale authentifiée visible.
+- Bordereau et option de délai relus; recherches ciblées de nouvelles pièces et des deux originaux fournisseur sans nouveau justificatif validé.
+- Pont arithmétique recalculé, rapprochement comptable non établi faute de preuves.
+- Décision du propriétaire et confirmation officielle du délai toujours nécessaires. Aucun dépôt ni transmission. NON FINALISÉ.
