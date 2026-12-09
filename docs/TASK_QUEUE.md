@@ -1,6 +1,6 @@
 # QUADROHOLDING — File des tâches
 
-**Mise à jour : 8 décembre 2026, 06 h 41, heure de Montréal — signé Taktak.**
+**Mise à jour : 9 décembre 2026, 12 h 58, heure de Montréal — signé Taktak.**
 Version publique et assainie. La version détaillée (sources, pièces, conditions de clôture) est le suivi privé des quinze actions dans Google Drive. Ne rien reprendre qui y est marqué acquis.
 
 Légende : **Dépend de** = ce qui doit arriver avant que l'action avance. « Matt » = accord ou geste du propriétaire. Aucune action ne comporte d'achat.
@@ -17,7 +17,7 @@ Dernier contrôle vérifié : [reprise du 8 décembre demandée à 06 h 25](../s
 | 4 | T2 / CO-17 et rapprochements 2024–2026 | Conserver les 42 références et le pont des 28 écritures (20 pistes, 8 sans candidat); conserver les nouvelles recherches fournisseur/contreparties documentées et utiliser le brouillon unique et son registre précisant le canal exact à faire approuver, avec les quatre annexes inchangées, pour la revue de Matt; résoudre attributions, écarts, banque, balance finale, clôture et frais | Comptable et pièces bancaires; **envoi au comptable : oui de Matt** |
 | 5 | Deux dossiers BMBD | Vérifier accusés et paramètres avant toute démarche; aucune réinscription en double | Consultation du suivi par le représentant habilité; oui de Matt par dossier |
 | 6 | 35 noms hors restauration | Établir activité réelle, entité, livres et signataire, nom par nom; trois nouvelles pistes sont qualifiées sans combler la description individuelle manquante | Faits fournis par Matt |
-| 7 | Registraire des entreprises | Consulter la fiche publique courante et la comparer à la grille préparée | **Geste de Matt lui-même** : acceptation des conditions du registre public (aucun agent ne coche ni ne redemande) |
+| 7 | Registraire des entreprises | 69 autres noms refusés le 11 novembre (2 acceptés). [Liste corrigée](../suivi/REQ-NOMS-REFUS-ET-LISTE-CORRIGEE-2026-12-09.md) prête : vraies traductions, toponymes officiels, génériques français. Lire les 3 lettres, puis redéposer par une déclaration de mise à jour courante ou contester | **Matt** : ouverture de Mon bureau (code clicSÉQUR), validation de la liste et des 10 noms à risque, **oui pour le dépôt**. La règle sur les conditions du registre public reste inchangée. |
 | 8 | ARC — retenues sur la paie | Confirmer le compte, les paramètres et les périodes avec les preuves de paie | Pièces de paie; représentant habilité |
 | 9 | CNESST employeur | Obtenir la décision, l’unité/taux et les paramètres acceptés; rapprocher la chronologie des salaires | Décision de l'organisme |
 | 10 | Établissement d'Hochelaga | Établir la situation réelle (fermeture, onboarding, réouverture) sans déduction | Faits fournis par Matt |

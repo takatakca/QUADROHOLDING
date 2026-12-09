@@ -635,3 +635,14 @@ Relève 0625, état, décisions et instructions GitHub, dernier commentaire de s
 AVANT : notes GitHub et Drive relues (jusqu'à la reprise 1349). PENDANT : chaque annexe confrontée à la lettre originale et aux sources déjà qualifiées; paquet privé nommé et ordonné créé dans Drive (bordereau, copies des pièces existantes, textes A03/A13/A14, fiches de manque A05/A07/A08/A10/A11/A12, projet de lettre, option de délai). APRÈS : 0/9 déposable telle quelle, 3 textes prêts sous confirmation, 6 pièces primaires manquantes. Détail : [suivi du paquet](../suivi/ANNEXES-RQ-PAQUET-2026-12-08-1356.md). Aucun envoi à un organisme.
 
 — Taktak
+
+
+## 2026-12-09 12 h 48 – 13 h 05 EST — REQ : refus des autres noms et liste corrigée
+
+AVANT : relu README, PROJECT_STATUS, TASK_QUEUE, AGENT_HANDOFF, la reprise du 7 décembre au soir et le journal; dans Drive, l'index maître, les notes A07 des 7 et 8 décembre et l'accusé REQ du 3 novembre. Constat : aucune note ne mentionnait les messages du REQ du 11 novembre.
+
+PENDANT : tentative d'ouvrir la boîte sécurisée du REQ à 12 h 49 : la session avait expiré et la reconnexion clicSÉQUR demande le code d'accès de l'entreprise, qui n'a **pas été saisi**. Les 3 lettres n'ont pas été lues. Accusé du 3 novembre extrait : 71 ajouts et 19 suppressions, avec variantes et précisions. Croisement avec l'état vu dans Mon bureau le 21 novembre : 2 noms acceptés, 69 refusés, 19 retirés. Règles IN-531 consultées.
+
+APRÈS : [note et liste corrigée](../suivi/REQ-NOMS-REFUS-ET-LISTE-CORRIGEE-2026-12-09.md) et [CSV](../suivi/REQ-liste-corrigee-2026-12-09.csv). PROJECT_STATUS (ligne Registraire) et TASK_QUEUE (action 7) mis à jour; note privée dans Drive. Aucun dépôt, aucune correction, aucun envoi externe, aucune case cochée. Courriel « TERMINÉ — Quadra Holding » **non envoyé** : aucun accès SMTP dans cette session. Projet non complété à 100 %.
+
+— Taktak
