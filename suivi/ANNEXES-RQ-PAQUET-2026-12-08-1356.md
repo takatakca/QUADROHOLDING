@@ -39,3 +39,21 @@ Fournir les six pièces manquantes et les champs des textes A03/A13/A14; décisi
 Aucun envoi à un organisme, achat, signature, session fiscale ou acceptation REQ.
 
 — Taktak
+
+
+## Contrôle du 9 décembre 2026, 18 h 53 – 19 h 00 EST
+
+Relus : commits publiés depuis le 8 décembre, PROJECT_STATUS, TASK_QUEUE, journal, suivi de finalisation du 9 décembre, commentaires de l'issue nº 7, journaux Drive et dossier privé du paquet.
+
+**Aucune confirmation de Matt et aucune des six pièces manquantes n'est arrivée depuis le 8 décembre, 14 h 05.** Aucun fichier du paquet n'a été modifié. Les passes parallèles des 8 et 9 décembre n'ont trouvé que des pièces de tiers ou d'autres sites, exclues.
+
+| Annexe | État au 9 décembre, 19 h |
+|---|---|
+| A03 | Texte prêt — attend la confirmation de Matt |
+| A13 | Texte prêt — attend la confirmation de Matt |
+| A14 | Structure prête — attend les raisons réelles de Matt |
+| A05, A07, A08, A10, A11, A12 | Manquent |
+
+**0 sur 9 déposable telle quelle; 3 textes en attente de confirmation; 6 pièces manquantes.** Une mise à jour du bordereau a été ajoutée au paquet privé. Échéance jeudi 11 décembre : la demande de délai et le dépôt restent des gestes de Matt. Aucun envoi à un organisme.
+
+— Taktak

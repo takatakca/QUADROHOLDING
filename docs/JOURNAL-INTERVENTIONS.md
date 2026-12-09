@@ -646,3 +646,10 @@ PENDANT : tentative d'ouvrir la boîte sécurisée du REQ à 12 h 49 : la sessio
 APRÈS : [note et liste corrigée](../suivi/REQ-NOMS-REFUS-ET-LISTE-CORRIGEE-2026-12-09.md) et [CSV](../suivi/REQ-liste-corrigee-2026-12-09.csv). PROJECT_STATUS (ligne Registraire) et TASK_QUEUE (action 7) mis à jour; note privée dans Drive. Aucun dépôt, aucune correction, aucun envoi externe, aucune case cochée. Courriel « TERMINÉ — Quadra Holding » **non envoyé** : aucun accès SMTP dans cette session. Projet non complété à 100 %.
 
 — Taktak
+
+
+## 2026-12-09 18 h 53 – 19 h 00 EST — Contrôle des annexes RQ avant l'échéance
+
+AVANT : notes GitHub et Drive relues (dernières passes du 9 décembre). PENDANT : recherche de confirmations et de pièces arrivées depuis le 8 décembre dans GitHub, Drive et la boîte accessible. APRÈS : rien de nouveau; tableau inchangé (3 textes en attente de Matt, 6 pièces manquantes, 0/9 déposable); mise à jour ajoutée au paquet privé et au [suivi du paquet](../suivi/ANNEXES-RQ-PAQUET-2026-12-08-1356.md). Aucun envoi à un organisme.
+
+— Taktak
