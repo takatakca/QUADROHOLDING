@@ -660,3 +660,10 @@ AVANT : notes GitHub et Drive relues (dernières passes du 9 décembre). PENDANT
 AVANT : relu GitHub jusqu'à cc290ac et Drive (notes de 18 h 53 et 19 h 00, bordereau 00b, dossier « 00 — INDEX ET RELÈVE »). PENDANT : contrôle du dépôt des 3 lettres du 11 novembre et d'une validation de la liste par Matt : **aucun des deux**. Préparation de la fiche de saisie complète des 69 noms et de la fiche de validation; recours revérifié sur les pages officielles. APRÈS : [note de passe](../suivi/REQ-PASSE-2026-12-09-SOIR.md), [fiche CSV](../suivi/REQ-fiche-de-saisie-69-noms-2026-12-09.csv), PROJECT_STATUS et TASK_QUEUE à jour, note privée dans Drive. Aucun dépôt, aucun achat, aucun envoi externe, aucune case cochée, aucune session REQ. Courriel « TERMINÉ — Quadra Holding » non envoyé : aucun accès SMTP.
 
 — Taktak
+
+
+## 2026-12-09 20 h 10 – 20 h 11 EST — REQ : recontrôle des retours de Matt
+
+AVANT : relu GitHub (aucun commit depuis 626ca30) et Drive. PENDANT : le dossier « 00 — INDEX ET RELÈVE » n'a aucun fichier nouveau ni modifié après 19 h 03. Aucun PDF ni document lié au REQ dans le Drive depuis. Aucune trace de validation de la liste ou des décisions en attente (13 noms, description de GROUPE TAKATAK, 33 noms hors restauration, deux secteurs). APRÈS : **rien de nouveau**. Le délai de contestation reste inconnu (lettres non lues; environ le 11 décembre si un délai de 30 jours s'applique). La liste de ce qui attend Matt est inchangée : voir la [note de 19 h](../suivi/REQ-PASSE-2026-12-09-SOIR.md), section 3. Aucun dépôt, aucun envoi, aucune session REQ. Courriel « TERMINÉ — Quadra Holding » non envoyé : aucun accès SMTP.
+
+— Taktak
