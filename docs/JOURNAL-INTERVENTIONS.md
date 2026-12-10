@@ -653,3 +653,10 @@ APRÈS : [note et liste corrigée](../suivi/REQ-NOMS-REFUS-ET-LISTE-CORRIGEE-202
 AVANT : notes GitHub et Drive relues (dernières passes du 9 décembre). PENDANT : recherche de confirmations et de pièces arrivées depuis le 8 décembre dans GitHub, Drive et la boîte accessible. APRÈS : rien de nouveau; tableau inchangé (3 textes en attente de Matt, 6 pièces manquantes, 0/9 déposable); mise à jour ajoutée au paquet privé et au [suivi du paquet](../suivi/ANNEXES-RQ-PAQUET-2026-12-08-1356.md). Aucun envoi à un organisme.
 
 — Taktak
+
+
+## 2026-12-09 18 h 59 – 19 h 08 EST — REQ : contrôle des retours de Matt et fiche de saisie
+
+AVANT : relu GitHub jusqu'à cc290ac et Drive (notes de 18 h 53 et 19 h 00, bordereau 00b, dossier « 00 — INDEX ET RELÈVE »). PENDANT : contrôle du dépôt des 3 lettres du 11 novembre et d'une validation de la liste par Matt : **aucun des deux**. Préparation de la fiche de saisie complète des 69 noms et de la fiche de validation; recours revérifié sur les pages officielles. APRÈS : [note de passe](../suivi/REQ-PASSE-2026-12-09-SOIR.md), [fiche CSV](../suivi/REQ-fiche-de-saisie-69-noms-2026-12-09.csv), PROJECT_STATUS et TASK_QUEUE à jour, note privée dans Drive. Aucun dépôt, aucun achat, aucun envoi externe, aucune case cochée, aucune session REQ. Courriel « TERMINÉ — Quadra Holding » non envoyé : aucun accès SMTP.
+
+— Taktak
