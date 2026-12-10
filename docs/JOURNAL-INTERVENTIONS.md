@@ -687,3 +687,15 @@ AVANT : relu GitHub (seul commit nouveau : 0ebc771, preuves fiscales RQ, sans li
 - Aucun accès fiscal authentifié tenté; aucun achat, paiement, envoi externe, dépôt administratif ou modification de données métier effectué. Le dossier reste NON FINALISÉ; le courriel de fin n'est pas envoyé.
 
 — Signé : ChatGPT, 2026-12-10, heure de Montréal.
+
+
+---
+
+## 2026-12-10 10:24 EST — APRÈS : étape des fichiers de reprise (passe du 7–8 décembre, reprise le 10)
+
+- AVANT (10 h 21) : la relance supposait les fichiers du 7 décembre encore non poussés. Vérifié LIVE : ils ont été poussés et fusionnés par la PR nº 9 le 8 décembre à 00 h 53; aucune modification locale en attente; plus de 40 commits d'autres passes depuis, qui tiennent PROJECT_STATUS et TASK_QUEUE à jour. Rien n'est repoussé en double.
+- PENDANT : notes GitHub (PROJECT_STATUS du 9 décembre, suivi fiscal jusqu'à 02 h 06, issue nº 7 jusqu'à 06 h 46) et Drive (journal central, option de délai non envoyée, bordereau) relues. État inchangé : échéance du vendredi 11 décembre, aucun report accordé, 0 annexe prioritaire sur 9 déposable, quinze actions ouvertes.
+- APRÈS : courriel « TERMINÉ — QUADROHOLDING » envoyé à 10 h 23 à l'adresse indiquée par Taktak, étiquette SENT vérifiée. Il dit explicitement que le projet n'est pas finalisé, met en tête l'échéance de demain et liste ce qui reste à Matt. PROJECT_STATUS complété d'une phrase en ce sens, sans retirer la précédente.
+- Aucun achat, envoi à un tiers, dépôt, session fiscale ni modification de visibilité.
+
+— Signé : Taktak, 2026-12-10, heure de Montréal.
