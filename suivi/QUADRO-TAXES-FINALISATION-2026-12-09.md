@@ -28,3 +28,8 @@ Aucune déclaration fiscale ne doit être considérée comme produite sans accus
 - Bordereau et option de délai relus; recherches ciblées de nouvelles pièces et des deux originaux fournisseur sans nouveau justificatif validé.
 - Pont arithmétique recalculé, rapprochement comptable non établi faute de preuves.
 - Décision du propriétaire et confirmation officielle du délai toujours nécessaires. Aucun dépôt ni transmission. NON FINALISÉ.
+
+## Reprise du 9 décembre, 20 h 18 EST
+- Nouveau balayage ciblé Gmail et Drive depuis la borne précédente; aucun justificatif primaire nouveau identifié. Note de contrôle intermédiaire et textes préparatoires relus.
+- Procédure interne de demande de délai complétée dans le dossier privé; signature, canal sécurisé, autorisation et confirmation officielle restent nécessaires.
+- Aucun dépôt ni transmission. NON FINALISÉ.
