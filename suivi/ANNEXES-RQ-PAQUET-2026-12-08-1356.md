@@ -54,6 +54,6 @@ Relus : commits publiés depuis le 8 décembre, PROJECT_STATUS, TASK_QUEUE, jour
 | A14 | Structure prête — attend les raisons réelles de Matt |
 | A05, A07, A08, A10, A11, A12 | Manquent |
 
-**0 sur 9 déposable telle quelle; 3 textes en attente de confirmation; 6 pièces manquantes.** Une mise à jour du bordereau a été ajoutée au paquet privé. Échéance jeudi 11 décembre : la demande de délai et le dépôt restent des gestes de Matt. Aucun envoi à un organisme.
+**0 sur 9 déposable telle quelle; 3 textes en attente de confirmation; 6 pièces manquantes.** Une mise à jour du bordereau a été ajoutée au paquet privé. Échéance consignée : vendredi 11 décembre 2026 (date exacte à confirmer dans la lettre originale) : la demande de délai et le dépôt restent des gestes de Matt. Aucun envoi à un organisme.
 
 — Taktak
