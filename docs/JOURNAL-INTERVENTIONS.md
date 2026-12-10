@@ -667,3 +667,10 @@ AVANT : relu GitHub jusqu'à cc290ac et Drive (notes de 18 h 53 et 19 h 00, bord
 AVANT : relu GitHub (aucun commit depuis 626ca30) et Drive. PENDANT : le dossier « 00 — INDEX ET RELÈVE » n'a aucun fichier nouveau ni modifié après 19 h 03. Aucun PDF ni document lié au REQ dans le Drive depuis. Aucune trace de validation de la liste ou des décisions en attente (13 noms, description de GROUPE TAKATAK, 33 noms hors restauration, deux secteurs). APRÈS : **rien de nouveau**. Le délai de contestation reste inconnu (lettres non lues; environ le 11 décembre si un délai de 30 jours s'applique). La liste de ce qui attend Matt est inchangée : voir la [note de 19 h](../suivi/REQ-PASSE-2026-12-09-SOIR.md), section 3. Aucun dépôt, aucun envoi, aucune session REQ. Courriel « TERMINÉ — Quadra Holding » non envoyé : aucun accès SMTP.
 
 — Taktak
+
+
+## 2026-12-09 21 h 13 – 21 h 14 EST — REQ : 2e recontrôle des retours de Matt
+
+AVANT : relu GitHub (seul commit nouveau : 0ebc771, preuves fiscales RQ, sans lien avec le REQ) et Drive. PENDANT : dans « 00 — INDEX ET RELÈVE », aucun fichier nouveau ni modifié après 20 h 12. La seule modification liée à Quadro (fichier « 16 — OPTION » du paquet RQ, 20 h 18) concerne Revenu Québec, pas le REQ. Aucun PDF ni document REQ. APRÈS : **rien de nouveau** : lettres du 11 novembre absentes; liste des 69 noms, 13 décisions, description de GROUPE TAKATAK, 33 noms hors restauration et deux secteurs non tranchés. Délai de contestation inconnu, possiblement jeudi 11 décembre. Ce qui attend Matt : [note de 19 h](../suivi/REQ-PASSE-2026-12-09-SOIR.md), section 3. Aucun dépôt ni envoi. Courriel « TERMINÉ — Quadra Holding » non envoyé : aucun accès SMTP.
+
+— Taktak
