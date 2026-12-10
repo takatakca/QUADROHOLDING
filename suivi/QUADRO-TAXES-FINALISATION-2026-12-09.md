@@ -33,3 +33,16 @@ Aucune déclaration fiscale ne doit être considérée comme produite sans accus
 - Nouveau balayage ciblé Gmail et Drive depuis la borne précédente; aucun justificatif primaire nouveau identifié. Note de contrôle intermédiaire et textes préparatoires relus.
 - Procédure interne de demande de délai complétée dans le dossier privé; signature, canal sécurisé, autorisation et confirmation officielle restent nécessaires.
 - Aucun dépôt ni transmission. NON FINALISÉ.
+
+
+## Reprise du 10 décembre 2026 — 01 h 25 EST
+- Relecture préalable confirmée : suivi GitHub, dossier consolidé du 7 décembre, reprise du 5 décembre, journal d'interventions; Drive : journal unifié, bordereau du paquet, note privée de passe et mises à jour du paquet.
+- Contrôle du dossier Drive de pièces : A01/A02 présents; A04 partiel; A06 historique/interne non validé; A03/A13/A14 restent des textes préparatoires sans confirmations du propriétaire; A05/A07/A08/A10/A11/A12 demeurent des fiches de manque. Le projet de réponse et l'option de délai restent non signés et non transmis.
+- Contrôle Gmail de la boîte connectée depuis le 9 décembre : aucune pièce nouvelle identifiable pour le 5837, l'assurance, le permis municipal, MAPAQ, services publics, achats ou les deux originaux Sysco. La recherche de noms exacts Sysco n'a retourné aucun message. Cette boîte n'établit pas l'accès à la boîte source OOEUF ni aux pièces détenues par des tiers.
+- Le document d'option de délai a une modification récente, mais son contenu confirme toujours : texte non signé, non approuvé, non envoyé; report non accordé. Aucune action fiscale LIVE n'est démontrée.
+- Correction calendaire : le 11 décembre 2026 tombe un vendredi (et non un jeudi comme indiqué dans certains libellés du paquet). La date d'échéance demeure le 11 décembre selon la lettre et le calcul consigné; vérifier l'échéance exacte dans la lettre originale avant tout dépôt.
+- Statut : NON FINALISÉ. Aucune annexe déposable telle quelle (0/9); 3 textes attendent les faits/confirmations de Matt; 6 pièces primaires manquent; 0/8 justificatifs et 0/2 originaux Sysco validés; 15 conditions ouvertes; écart comptable non résolu. Aucun clicSÉQUR, appel, demande de délai, signature, paiement, ajustement, dépôt ou envoi externe effectué.
+- Prochaine étape bloquée : décision de Matt sur la demande de délai et/ou la réponse partielle; réception des pièces primaires des détenteurs identifiés; authentification clicSÉQUR et transmission officielle réservées au propriétaire autorisé. Ne pas substituer les pièces de tiers.
+- Aucun courriel « TERMINÉ — QUADRO taxes » envoyé, le projet n'étant pas finalisé.
+
+— Taktak
