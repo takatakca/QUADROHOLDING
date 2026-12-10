@@ -687,3 +687,10 @@ AVANT : relu GitHub (seul commit nouveau : 0ebc771, preuves fiscales RQ, sans li
 - Aucun accès fiscal authentifié tenté; aucun achat, paiement, envoi externe, dépôt administratif ou modification de données métier effectué. Le dossier reste NON FINALISÉ; le courriel de fin n'est pas envoyé.
 
 — Signé : ChatGPT, 2026-12-09, heure de Montréal.
+
+
+## 2026-12-10 02:00 EST — RECTIFICATIF d'horodatage de la reprise GitHub
+
+L'entrée immédiatement précédente a été horodatée « 2026-12-09 20:16 EST » par erreur. L'heure de cette session est le **10 décembre 2026, 02:00 EST**. Son contenu et les actions décrites restent inchangés; seul l'horodatage de l'intervention est corrigé par le présent addendum. Aucun autre changement métier.
+
+— Signé : ChatGPT, 2026-12-10, heure de Montréal.
