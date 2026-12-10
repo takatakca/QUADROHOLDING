@@ -46,3 +46,17 @@ Aucune déclaration fiscale ne doit être considérée comme produite sans accus
 - Aucun courriel « TERMINÉ — QUADRO taxes » envoyé, le projet n'étant pas finalisé.
 
 — Taktak
+
+
+## Reprise du 10 décembre 2026 — 02 h 06 EST — vérification complémentaire
+
+- GitHub relu depuis le dernier checkpoint du 10 décembre à 01 h 25 EST. Aucun changement d'état métier ni preuve privée nouvelle accessible dans cette session.
+- Deux recherches Gmail ciblées sur les messages du 10 décembre (pièces QUADRO/RQ, fournisseurs, assurance, permis et messages du propriétaire) n'ont retourné aucun fil correspondant. Résultat limité à la boîte connectée et aux termes/filtres utilisés; cela ne prouve pas l'absence de documents dans d'autres boîtes ou chez les tiers.
+- Drive demeure indisponible dans cette session; aucun fichier privé n'a été consulté, modifié ou présumé absent.
+- Vérification publique officielle : les actes accomplis dans Mon dossier pour les entreprises par les responsables des services électroniques ont le même effet juridique que des instructions écrites signées; l'accès et les actions restent donc réservés au représentant habilité. Source : https://www.revenuquebec.ca/fr/entreprises/mon-dossier-pour-les-entreprises/conditions-dutilisation-mon-dossier-pour-les-entreprises/
+- Vérification publique REQ : le guide RE-402.G (2026-05) distingue correction d'une déclaration antérieure erronée, mise à jour courante/annuelle pour changement récent et correction administrative d'une erreur du Registraire. Sans lecture des trois lettres du 11 novembre, la procédure adaptée aux 69 refus ne peut pas être arrêtée. Source : https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/emploi-solidarite-sociale/registraire_entreprises/RE-402-G_REQ_Guide_DECL_DMJ_COR.pdf
+- Correction calendaire confirmée : le 11 décembre 2026 est un vendredi. La date d'échéance consignée reste le 11 décembre, mais la lettre originale doit être relue pour confirmer le délai et son mode de calcul avant toute transmission.
+- État inchangé : 0/9 annexe prioritaire validée; 3 textes en attente de faits/confirmations du propriétaire; 6 pièces primaires manquantes; 0/8 justificatifs et 0/2 originaux Sysco validés; 15 conditions ouvertes; aucun report confirmé; aucun dépôt, paiement, signature, appel ou envoi externe. NON FINALISÉ.
+- Aucun courriel de clôture envoyé : les conditions de vérification de tous les items ne sont pas satisfaites.
+
+— ChatGPT, 2026-12-10, 02 h 06 EST.
