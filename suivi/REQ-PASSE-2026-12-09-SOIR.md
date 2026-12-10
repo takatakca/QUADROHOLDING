@@ -23,7 +23,7 @@
 
 | ☐ | Geste | Pourquoi |
 |---|---|---|
-| ☐ | Ouvrir Mon bureau du REQ (code clicSÉQUR) → Centre de communications → boîte sécurisée → ouvrir et enregistrer en PDF les 3 messages du 11 novembre → les déposer dans Drive « 00 — INDEX ET RELÈVE » | Motifs exacts et voie ou délai de recours. **À faire avant le jeudi 11 décembre**, au cas où un délai de 30 jours s'appliquerait |
+| ☐ | Ouvrir Mon bureau du REQ (code clicSÉQUR) → Centre de communications → boîte sécurisée → ouvrir et enregistrer en PDF les 3 messages du 11 novembre → les déposer dans Drive « 00 — INDEX ET RELÈVE » | Motifs exacts et voie ou délai de recours. **À faire avant le vendredi 11 décembre 2026 (date et délai exacts à confirmer dans les lettres originales)**, au cas où un délai de 30 jours s'appliquerait |
 | ☐ | Dire : redéposer (déclaration courante) **ou** contester | Dépôt externe : oui de Matt requis |
 | ☐ | Transmettre lui-même la déclaration courante, ou autoriser un agent pour cet item précis, pendant une session qu'il ouvre | Aucun agent ne saisit le code d'accès |
 
