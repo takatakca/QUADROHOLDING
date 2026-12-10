@@ -674,3 +674,16 @@ AVANT : relu GitHub (aucun commit depuis 626ca30) et Drive. PENDANT : le dossier
 AVANT : relu GitHub (seul commit nouveau : 0ebc771, preuves fiscales RQ, sans lien avec le REQ) et Drive. PENDANT : dans « 00 — INDEX ET RELÈVE », aucun fichier nouveau ni modifié après 20 h 12. La seule modification liée à Quadro (fichier « 16 — OPTION » du paquet RQ, 20 h 18) concerne Revenu Québec, pas le REQ. Aucun PDF ni document REQ. APRÈS : **rien de nouveau** : lettres du 11 novembre absentes; liste des 69 noms, 13 décisions, description de GROUPE TAKATAK, 33 noms hors restauration et deux secteurs non tranchés. Délai de contestation inconnu, possiblement jeudi 11 décembre. Ce qui attend Matt : [note de 19 h](../suivi/REQ-PASSE-2026-12-09-SOIR.md), section 3. Aucun dépôt ni envoi. Courriel « TERMINÉ — Quadra Holding » non envoyé : aucun accès SMTP.
 
 — Taktak
+
+
+---
+
+## 2026-12-09 20:16 EST — APRÈS : reprise de finalisation par le connecteur GitHub
+
+- Connexion GitHub vérifiée : dépôt officiel `takatakca/QUADROHOLDING`, branche par défaut `main`, accessible en lecture. Notes relues selon l'ordre de `docs/AGENT_HANDOFF.md` : README, PROJECT_STATUS, TASK_QUEUE, AGENT_HANDOFF, DECISIONS, DEPLOYMENT, note de finalisation/benchmark du 6 décembre, suivi des quinze actions du 7 décembre, suivi REQ du 9 décembre et derniers commentaires de l'issue nº 7.
+- Nature du dépôt confirmée par le README et DEPLOYMENT : index public et journal d'un dossier administratif; documents Markdown seulement, sans application, site, base de données ou service à déployer. Le plan de tests logiciels T01–T12 préparé dans la conversation n'est donc pas applicable à ce dépôt. Aucun test logiciel, déploiement, fusion ou modification de code n'a été effectué.
+- État officiel relu : quinze actions administratives toujours ouvertes; priorité RQ et REQ dépendent de pièces, de consultations ou de décisions réservées au propriétaire. Les acquis documentaires existants sont préservés et ne sont pas refaits. Le benchmark Ownr du 6 décembre est déjà consigné; aucune nouvelle analyse concurrentielle n'est nécessaire pour cette passe.
+- Google Drive : le connecteur de ce compte est signalé DISABLED_BY_ADMIN / non disponible. Les notes et pièces privées n'ont pas été lues ni modifiées. Cette observation décrit l'accès de cette session et ne prétend pas établir l'état des autres comptes ou copies.
+- Aucun accès fiscal authentifié tenté; aucun achat, paiement, envoi externe, dépôt administratif ou modification de données métier effectué. Le dossier reste NON FINALISÉ; le courriel de fin n'est pas envoyé.
+
+— Signé : ChatGPT, 2026-12-09, heure de Montréal.
