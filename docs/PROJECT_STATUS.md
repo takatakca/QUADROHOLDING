@@ -39,3 +39,13 @@ La provenance des 17 communications historiques et les préparations corrigées 
 Aucun achat. Aucun envoi externe sans le oui de Matt par item. LIVE seulement. Aucun WordPress. MongoDB interdit : PostgreSQL sur Coolify seulement. Courriel par SMTP seulement, jamais Resend. Ne jamais remplacer le travail existant : travailler par-dessus.
 
 — Taktak
+
+
+## Relève du 11 décembre — contournement des accès
+
+- AVANT : journal, état et décisions relus; la reprise précédente est conservée.
+- PENDANT : registre des issues revérifié; le suivi unifié reste ouvert. Aucun accès privé ni preuve officielle nouvelle dans le périmètre GitHub. Les échéances distinctes ne doivent pas être confondues; la date des retenues reste à confirmer par le représentant habilité.
+- APRÈS : pour clôturer, exiger une décision explicite par démarche, les pièces originales vérifiées, puis un accusé officiel et le statut correspondant. Ne pas assimiler une demande de délai à son acceptation. Aucun contrôle métier supplémentaire certifié.
+- Blocage : carte de reconnexion Drive signalée par le superviseur; connecteur volontairement non invoqué, accès non retesté. Journal privé à synchroniser après restauration par Matt. Aucun reset, courriel, envoi externe, achat, paiement, signature ou session fiscale.
+
+— ChatGPT, 11 décembre 2026, heure de Montréal.
