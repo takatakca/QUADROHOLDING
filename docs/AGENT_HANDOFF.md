@@ -35,3 +35,12 @@ Mettre à jour PROJECT_STATUS et TASK_QUEUE si l'état change, écrire l'entrée
 La restriction REQ reste entière : aucune case cochée, aucune nouvelle demande de consentement, aucun accès au dossier individuel par détour. Les accès Drive de la reprise unifiée fonctionnent; un blocage signalé par une autre branche ne vaut que pour cette branche.
 
 — Taktak
+
+## Mise à jour du 11 décembre 2026, 00 h 54
+
+- **Avis de fin :** suivre la consigne la plus récente du fil de reprise. Au 11 décembre à 00 h 47 : aucun courriel pour cette passe. Les variantes de sujet antérieures sont consignées dans [DECISIONS.md](DECISIONS.md).
+- **Relais du 10 décembre :** les passes de l'après-midi et du soir sont publiées dans l'[issue nº 7](https://github.com/takatakca/QUADROHOLDING/issues/7), pas dans `main`. Les lire avant de reprendre.
+- **Déjà qualifié, ne pas refaire :** le projet de bail non signé d'un autre terrain et les archives du litige distinct arrivés le 10 décembre au soir ([reprise du 11 décembre](../suivi/REPRISE-2026-12-11-0050-AUDIT-ET-ECHEANCE.md)).
+- **Confidentialité :** ne publier ici aucun inventaire des données sensibles déjà présentes; il est tenu dans la note privée Drive du 11 décembre.
+
+— Taktak
