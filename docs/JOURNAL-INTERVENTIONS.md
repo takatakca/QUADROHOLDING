@@ -712,3 +712,14 @@ PENDANT : Gmail connecté (lecture seule) : aucune décision de Matt, aucun mess
 APRÈS : [reprise du 11 décembre](../suivi/REPRISE-2026-12-11-0050-AUDIT-ET-ECHEANCE.md); DECISIONS, PROJECT_STATUS, TASK_QUEUE, AGENT_HANDOFF et README complétés, un commit par fichier, sur la branche `docs/reprise-2026-12-11-audit-echeance` fusionnée dans `main` par pull request; note privée Drive dans « 00 — INDEX ET RELÈVE ». État inchangé : 0 annexe prioritaire sur 9 validée, quinze actions ouvertes, aucun report confirmé. Aucun achat, paiement, envoi externe, signature, dépôt, session fiscale, case cochée, changement de visibilité ni suppression. **Aucun courriel envoyé**, sur consigne du 11 décembre à 00 h 47.
 
 — Taktak, 2026-12-11, heure de Montréal.
+
+
+## 2026-12-11 14 h 40 EST — Reprise superviseur
+
+AVANT : suivi fiscal, audit du jour, file des tâches et journal relus. Drive non disponible selon le blocage de session signalé; aucune reconnexion tentée.
+
+PENDANT : PR 11 fusionnée, PR 8 et 9 fusionnées. Recherche différentielle Gmail en lecture seule : résultats de coordination et un message avec dix images; inspection visuelle des dix images, captures de commandes et transaction en traitement, aucune preuve primaire suffisante pour clôturer un contrôle. Aucune nouvelle validation comptable. Échéances consignées maintenues sous réserve de lecture des originaux; aucune confirmation officielle nouvelle.
+
+APRÈS : dossier NON FINALISÉ. Préparations existantes conservées; décision du représentant habilité urgente sur réponse et délai, vérification des lettres et des obligations distinctes. Drive à compléter lorsque l'accès déjà autorisé sera disponible, sans reconnexion dans cette passe. Aucun envoi, signature, accès fiscal, achat, paiement, reset ni modification de visibilité. Aucun détail privé ajouté.
+
+— ChatGPT, 2026-12-11, heure de Montréal.
