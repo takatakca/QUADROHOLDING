@@ -699,3 +699,16 @@ AVANT : relu GitHub (seul commit nouveau : 0ebc771, preuves fiscales RQ, sans li
 - Aucun achat, envoi à un tiers, dépôt, session fiscale ni modification de visibilité.
 
 — Signé : Taktak, 2026-12-10, heure de Montréal.
+
+
+---
+
+## 2026-12-11 00 h 48 – 00 h 56 EST — Reprise : contrôle différentiel, audit du dépôt, échéance du jour
+
+AVANT : relu README, PROJECT_STATUS, TASK_QUEUE, AGENT_HANDOFF, DECISIONS, DEPLOYMENT, la fin de ce journal, le suivi fiscal des 9 et 10 décembre, l'issue nº 7 jusqu'au relais de 19 h 52 et l'issue nº 10; dans Drive, le journal central jusqu'à l'entrée de 19 h 53 et le bordereau du paquet. Aucun commit sur `main` depuis le 10 décembre à 11 h 01.
+
+PENDANT : Gmail connecté (lecture seule) : aucune décision de Matt, aucun message de l'organisme, aucune pièce. Deux arrivées Drive du 10 décembre au soir qualifiées : un projet de bail non signé d'un autre terrain (ne comble pas A07) et quatre archives du litige distinct (aucune pièce correspondant aux annexes manquantes; trois archives non ouvertes, hors périmètre). Échéances recalculées à l'horloge : Revenu Québec, 20 novembre + 21 jours = vendredi 11 décembre; Registraire, 11 novembre + 30 jours = vendredi 11 décembre si ce délai s'applique. Audit du dépôt : 78 liens internes, 0 cassé; constat de confidentialité du 5 décembre toujours vrai (inventaire en privé seulement); 9 cibles Drive citées vérifiées privées; quatre variantes du sujet de l'avis de fin consignées. L'entrée du 9 décembre à 21 h 13 dit « jeudi 11 décembre » : c'est un vendredi; l'entrée est conservée.
+
+APRÈS : [reprise du 11 décembre](../suivi/REPRISE-2026-12-11-0050-AUDIT-ET-ECHEANCE.md); DECISIONS, PROJECT_STATUS, TASK_QUEUE, AGENT_HANDOFF et README complétés, un commit par fichier, sur la branche `docs/reprise-2026-12-11-audit-echeance` fusionnée dans `main` par pull request; note privée Drive dans « 00 — INDEX ET RELÈVE ». État inchangé : 0 annexe prioritaire sur 9 validée, quinze actions ouvertes, aucun report confirmé. Aucun achat, paiement, envoi externe, signature, dépôt, session fiscale, case cochée, changement de visibilité ni suppression. **Aucun courriel envoyé**, sur consigne du 11 décembre à 00 h 47.
+
+— Taktak, 2026-12-11, heure de Montréal.
