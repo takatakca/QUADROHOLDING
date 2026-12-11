@@ -1,11 +1,13 @@
 # QUADROHOLDING — File des tâches
 
-**Mise à jour : 9 décembre 2026, 12 h 58, heure de Montréal — signé Taktak.**
+**Mise à jour : 11 décembre 2026, 00 h 54, heure de Montréal — signé Taktak.** (Précédente : 9 décembre 2026, 12 h 58.)
 Version publique et assainie. La version détaillée (sources, pièces, conditions de clôture) est le suivi privé des quinze actions dans Google Drive. Ne rien reprendre qui y est marqué acquis.
 
 Légende : **Dépend de** = ce qui doit arriver avant que l'action avance. « Matt » = accord ou geste du propriétaire. Aucune action ne comporte d'achat.
 
-Dernier contrôle vérifié : [reprise du 8 décembre demandée à 06 h 25](../suivi/REPRISE-15-ACTIONS-2026-12-08-0625.md). Huit écritures et quinze conditions revalidées; aucun candidat ni clôture supplémentaire. Calcul exact de l’écart sur dix-neuf postes, origine non résolue. Neuf priorités RQ non validées; banque et ventes incomplètes séparément. Réceptions strictement après 06:05:31 et jusqu’à 06:25:08 EST : trois corps de courriels et neuf lectures ciblées Drive, aucun justificatif primaire ou accord QUADRO exact identifié dans le périmètre. Une copie commerciale reste secondaire et ne clôt pas Hochelaga. Dix canoniques, 135 cellules natives et 90 champs CSV concordants; aucun changement ni export. Préparations et analyse concurrentielle conservées. Rapport privé et archive complémentaire de 17 fichiers sauvegardés et contrôlés. Aucun envoi ni transmission.
+Dernier contrôle vérifié : [reprise du 11 décembre à 00 h 48](../suivi/REPRISE-2026-12-11-0050-AUDIT-ET-ECHEANCE.md). Rien de nouveau de Matt; les arrivées du 10 décembre au soir ne comblent aucune annexe; échéance de l'action 1 aujourd'hui, recours de l'action 7 possiblement aujourd'hui. Les relais horaires du 10 décembre sont dans l'[issue nº 7](https://github.com/takatakca/QUADROHOLDING/issues/7).
+
+Dernière revalidation comptable complète : [reprise du 8 décembre demandée à 06 h 25](../suivi/REPRISE-15-ACTIONS-2026-12-08-0625.md). Huit écritures et quinze conditions revalidées; aucun candidat ni clôture supplémentaire. Calcul exact de l’écart sur dix-neuf postes, origine non résolue. Neuf priorités RQ non validées; banque et ventes incomplètes séparément. Réceptions strictement après 06:05:31 et jusqu’à 06:25:08 EST : trois corps de courriels et neuf lectures ciblées Drive, aucun justificatif primaire ou accord QUADRO exact identifié dans le périmètre. Une copie commerciale reste secondaire et ne clôt pas Hochelaga. Dix canoniques, 135 cellules natives et 90 champs CSV concordants; aucun changement ni export. Préparations et analyse concurrentielle conservées. Rapport privé et archive complémentaire de 17 fichiers sauvegardés et contrôlés. Aucun envoi ni transmission.
 
 ## Quinze actions administratives ouvertes
 
@@ -17,7 +19,7 @@ Dernier contrôle vérifié : [reprise du 8 décembre demandée à 06 h 25](../s
 | 4 | T2 / CO-17 et rapprochements 2024–2026 | Conserver les 42 références et le pont des 28 écritures (20 pistes, 8 sans candidat); conserver les nouvelles recherches fournisseur/contreparties documentées et utiliser le brouillon unique et son registre précisant le canal exact à faire approuver, avec les quatre annexes inchangées, pour la revue de Matt; résoudre attributions, écarts, banque, balance finale, clôture et frais | Comptable et pièces bancaires; **envoi au comptable : oui de Matt** |
 | 5 | Deux dossiers BMBD | Vérifier accusés et paramètres avant toute démarche; aucune réinscription en double | Consultation du suivi par le représentant habilité; oui de Matt par dossier |
 | 6 | 35 noms hors restauration | Établir activité réelle, entité, livres et signataire, nom par nom; trois nouvelles pistes sont qualifiées sans combler la description individuelle manquante | Faits fournis par Matt |
-| 7 | Registraire des entreprises | 9 déc. 19 h : rien reçu de Matt; [fiche de saisie et fiche de validation](../suivi/REQ-PASSE-2026-12-09-SOIR.md) prêtes. 69 autres noms refusés le 11 novembre (2 acceptés). [Liste corrigée](../suivi/REQ-NOMS-REFUS-ET-LISTE-CORRIGEE-2026-12-09.md) prête : vraies traductions, toponymes officiels, génériques français. Lire les 3 lettres, puis redéposer par une déclaration de mise à jour courante ou contester | **Matt** : ouverture de Mon bureau (code clicSÉQUR), validation de la liste et des 10 noms à risque, **oui pour le dépôt**. La règle sur les conditions du registre public reste inchangée. |
+| 7 | Registraire des entreprises | 9 déc. 19 h : rien reçu de Matt; [fiche de saisie et fiche de validation](../suivi/REQ-PASSE-2026-12-09-SOIR.md) prêtes. 69 autres noms refusés le 11 novembre (2 acceptés). [Liste corrigée](../suivi/REQ-NOMS-REFUS-ET-LISTE-CORRIGEE-2026-12-09.md) prête : vraies traductions, toponymes officiels, génériques français. Lire les 3 lettres, puis redéposer par une déclaration de mise à jour courante ou contester. 11 déc. : délai de recours possiblement aujourd'hui (11 novembre + 30 jours), à confirmer dans les lettres | **Matt** : ouverture de Mon bureau (code clicSÉQUR), validation de la liste et des 10 noms à risque, **oui pour le dépôt**. La règle sur les conditions du registre public reste inchangée. |
 | 8 | ARC — retenues sur la paie | Confirmer le compte, les paramètres et les périodes avec les preuves de paie | Pièces de paie; représentant habilité |
 | 9 | CNESST employeur | Obtenir la décision, l’unité/taux et les paramètres acceptés; rapprocher la chronologie des salaires | Décision de l'organisme |
 | 10 | Établissement d'Hochelaga | Établir la situation réelle (fermeture, onboarding, réouverture) sans déduction | Faits fournis par Matt |
@@ -28,6 +30,8 @@ Dernier contrôle vérifié : [reprise du 8 décembre demandée à 06 h 25](../s
 | 15 | Emplois d'été Canada 2027 | Chercher seulement la preuve d'un dépôt antérieur à la fermeture de l'appel | Aucune nouvelle demande rétroactive |
 
 Le courriel de fin au nouveau sujet **« TERMINÉ — QUADRO »** reste **non envoyé** tant que tous les items ne sont pas vérifiés. Aucun envoi externe, dépôt ou correction sans accord de Matt sur l'item exact.
+
+Précision du 11 décembre : un avis de fin **d'étape** « TERMINÉ — QUADROHOLDING » a été envoyé le 10 décembre à 10 h 23; il ne vaut pas finalisation. Consigne du 11 décembre, 00 h 47 : aucun courriel pour cette passe. La consigne la plus récente du fil prévaut ([DECISIONS](DECISIONS.md)).
 
 ## Tâches du dépôt
 
