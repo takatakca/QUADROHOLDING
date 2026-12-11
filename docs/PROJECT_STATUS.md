@@ -1,6 +1,6 @@
 # QUADROHOLDING — État du projet
 
-**Dernière mise à jour : 9 décembre 2026, 21 h 14, heure de Montréal — signé Taktak.**
+**Dernière mise à jour : 11 décembre 2026, 00 h 54, heure de Montréal — signé Taktak.** (Précédente : 9 décembre 2026, 21 h 14.)
 Ce dépôt est **public** : aucune donnée fiscale, aucun montant, aucun numéro de dossier ou de compte, aucune adresse personnelle, aucune pièce et aucun lien vers un dossier privé. Le détail vit dans le dossier privé Google Drive du propriétaire.
 
 ## Nature du dépôt
@@ -23,7 +23,11 @@ La provenance des 17 communications historiques et les préparations corrigées 
 
 **Le projet n'est pas terminé à 100 %.** Les préparations, extractions, qualifications et classements terminés ne valent ni dépôt, ni acceptation, ni paiement, ni validation comptable. Le courriel de fin reste non envoyé jusqu'à vérification de tous les items, conformément à la condition explicite de Matt. **Mise à jour du 10 décembre, 10 h 23 :** sur la consigne permanente de Matt (courriel à chaque fin d'étape, avec le fait, le vérifié et le reste), le courriel « TERMINÉ — QUADROHOLDING » a été envoyé à l'adresse indiquée par Taktak; il annonce la fin d'une étape et l'échéance du 11 décembre, **pas** la finalisation du projet.
 
+**Mise à jour du 11 décembre, 00 h 54 — jour de l'échéance :** aucune décision de Matt ni pièce primaire reçue dans les sources accessibles. Les deux arrivées du 10 décembre au soir (projet de bail non signé d'un autre terrain, archives du litige distinct) ne comblent aucune annexe manquante. Échéance de Revenu Québec : **aujourd'hui**; délai de recours au Registraire : possiblement aujourd'hui aussi, à confirmer dans les lettres. Audit du dépôt : 78 liens internes sans erreur; le constat de confidentialité du 5 décembre reste vrai; les 9 cibles Drive citées sont privées. Aucun courriel pour cette passe, sur consigne. Détail : [reprise du 11 décembre](../suivi/REPRISE-2026-12-11-0050-AUDIT-ET-ECHEANCE.md).
+
 ## Ce qui débloque le plus, dans l'ordre
+
+**Aujourd'hui, vendredi 11 décembre 2026 :** les points 1 et 3 peuvent tous deux arriver à échéance aujourd'hui. Liste du jour : [ce qui attend Matt](../suivi/REPRISE-2026-12-11-0050-AUDIT-ET-ECHEANCE.md#aujourdhui-vendredi-11-décembre--ce-qui-attend-matt).
 
 1. **Décision de Matt sur la réponse prioritaire avant le 11 décembre** : envoyer ou non la demande de report déjà rédigée, ou répondre avec les pièces disponibles. Les deux sont des envois externes : texte final, pièces, destinataire et canal approuvés par Matt pour cet item.
 2. **Pièces détenues par l'entreprise et des tiers** : relevés bancaires complets, registres d'achats et de ventes, droit d'occupation, certificat municipal, permis alimentaire, assurance, factures de services (détail dans le dossier de contrôle).
