@@ -723,3 +723,14 @@ PENDANT : PR 11 fusionnée, PR 8 et 9 fusionnées. Recherche différentielle Gma
 APRÈS : dossier NON FINALISÉ. Préparations existantes conservées; décision du représentant habilité urgente sur réponse et délai, vérification des lettres et des obligations distinctes. Drive à compléter lorsque l'accès déjà autorisé sera disponible, sans reconnexion dans cette passe. Aucun envoi, signature, accès fiscal, achat, paiement, reset ni modification de visibilité. Aucun détail privé ajouté.
 
 — ChatGPT, 2026-12-11, heure de Montréal.
+
+
+## 2026-12-12 13 h 48 EST — Relève opérateur
+
+AVANT : état, file et journal relus. Nouvelle autorité technique permanente communiquée par Matt; réserves paiement, code, signature, secret et holds nommés hors périmètre.
+
+PENDANT : recherche des PR ouvertes : aucune. Dépôt documentaire, aucune migration ni livraison technique applicable. L'échéance consignée de la veille est passée; aucune preuve officielle de réponse, report ou conséquence dans les sources relues. Priorité : obtenir le statut officiel et actualiser le dossier privé avant toute démarche. Ne pas présumer un refus ni une acceptation.
+
+APRÈS : aucune clôture métier nouvelle. Accès Drive précédemment bloqué, non retesté afin de préserver la consigne de contournement; synchronisation privée en attente. Aucun courriel, reset, paiement, signature, accès fiscal authentifié ou transmission. Aucun détail privé ajouté.
+
+— ChatGPT, 2026-12-12, heure de Montréal.
