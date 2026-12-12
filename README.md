@@ -2,7 +2,7 @@
 
 Index public du dossier administratif de Quadro Holdings Ltée (restaurants, Montréal).
 
-**Ce dépôt est public. Il ne contient aucune donnée fiscale, aucun montant, aucun solde, aucun numéro de compte, aucun code d'accès et aucun document officiel.** Les pièces et les fiches détaillées sont conservées en privé (Google Drive du propriétaire et dossier local OneDrive), jamais ici.
+**Ce dépôt est public et doit être utilisé uniquement pour la coordination expurgée.** Les pièces fiscales, comptes, montants et autres données confidentielles sont réservés au dossier privé du propriétaire. Un audit antérieur a relevé une vérification de l'historique public à effectuer; ne pas déduire de cette règle que toutes les anciennes versions ont été assainies. Toute décision de visibilité et de traitement de l'historique est suivie séparément.
 
 > **Audit du 11 décembre 2026 :** des fichiers antérieurs au 5 décembre ne respectent pas encore pleinement cette règle. L'inventaire est tenu dans le dossier privé; la décision de visibilité du dépôt appartient au propriétaire ([DECISIONS.md](docs/DECISIONS.md)).
 
@@ -49,6 +49,7 @@ Une fiche par institution, mise à jour à chaque reprise :
 - [Décisions](docs/DECISIONS.md) — décisions en vigueur et décisions réservées au propriétaire.
 - [Déploiement](docs/DEPLOYMENT.md) — aucun déploiement : dépôt documentaire.
 - [Finalisation et benchmark du 6 décembre 2026](docs/FINALISATION-ET-BENCHMARK-2026-12-06.md).
+- [Relève du 12 décembre 2026 — contrôle post-échéance](suivi/REPRISE-2026-12-12-POST-ECHEANCE.md) : échéance fiscale passée, statut officiel non confirmé, aucun service à déployer dans ce dépôt.
 - **Dernière reprise vérifiée : [11 décembre 2026, 00 h 48](suivi/REPRISE-2026-12-11-0050-AUDIT-ET-ECHEANCE.md)** — échéances du jour et ce qui attend Matt.
 - Suivis du 8 au 10 décembre : [paquet des neuf annexes RQ](suivi/ANNEXES-RQ-PAQUET-2026-12-08-1356.md), [refus REQ et liste corrigée](suivi/REQ-NOMS-REFUS-ET-LISTE-CORRIGEE-2026-12-09.md), [passe REQ du 9 décembre au soir](suivi/REQ-PASSE-2026-12-09-SOIR.md), [suivi fiscal des 9 et 10 décembre](suivi/QUADRO-TAXES-FINALISATION-2026-12-09.md); relais horaires dans l'[issue nº 7](https://github.com/takatakca/QUADROHOLDING/issues/7).
 - Suivis publics antérieurs : [dossier de contrôle TPS/TVQ](suivi/DOSSIER-CONTROLE-TPS-TVQ-2026-12-07.md), [reprise des quinze actions du 7 décembre au soir](suivi/REPRISE-15-ACTIONS-2026-12-07-SOIR.md), [relève TPS/TVQ du 8 décembre](suivi/RELEVE-TPS-TVQ-2026-12-08-0011.md).
