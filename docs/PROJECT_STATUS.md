@@ -35,7 +35,7 @@ La provenance des 17 communications historiques et les préparations corrigées 
 
 ## Ce qui débloque le plus, dans l'ordre
 
-**Aujourd'hui, vendredi 11 décembre 2026 :** les points 1 et 3 peuvent tous deux arriver à échéance aujourd'hui. Liste du jour : [ce qui attend Matt](../suivi/REPRISE-2026-12-11-0050-AUDIT-ET-ECHEANCE.md#aujourdhui-vendredi-11-décembre--ce-qui-attend-matt).
+**Note historique du vendredi 11 décembre 2026 (date révolue) :** les points 1 et 3 étaient susceptibles d'arriver à échéance ce jour-là. Voir [la relève historique](../suivi/REPRISE-2026-12-11-0050-AUDIT-ET-ECHEANCE.md#aujourdhui-vendredi-11-décembre--ce-qui-attend-matt); la mise à jour du 12 décembre ci-dessus régit le suivi actuel.
 
 1. **Décision de Matt sur la réponse prioritaire avant le 11 décembre** : envoyer ou non la demande de report déjà rédigée, ou répondre avec les pièces disponibles. Les deux sont des envois externes : texte final, pièces, destinataire et canal approuvés par Matt pour cet item.
 2. **Pièces détenues par l'entreprise et des tiers** : relevés bancaires complets, registres d'achats et de ventes, droit d'occupation, certificat municipal, permis alimentaire, assurance, factures de services (détail dans le dossier de contrôle).
