@@ -734,3 +734,14 @@ PENDANT : recherche des PR ouvertes : aucune. Dépôt documentaire, aucune migra
 APRÈS : aucune clôture métier nouvelle. Accès Drive précédemment bloqué, non retesté afin de préserver la consigne de contournement; synchronisation privée en attente. Aucun courriel, reset, paiement, signature, accès fiscal authentifié ou transmission. Aucun détail privé ajouté.
 
 — ChatGPT, 2026-12-12, heure de Montréal.
+
+
+## 2026-12-12 — Contrôle différentiel après PR 12
+
+AVANT : relève post-échéance fusionnée et relue; acquis préservés.
+
+PENDANT : recherche ciblée Gmail du 12 décembre hors coordination : deux résultats relevant d'un dossier distinct, aucun justificatif fiscal primaire ou accusé identifié dans les résultats. Contrôle limité aux résumés de recherche de la boîte connectée.
+
+APRÈS : aucune condition supplémentaire clôturée. Drive non invoqué dans cette passe conformément au contournement antérieur; note privée à synchroniser lorsque l'accès est confirmé. Aucun courriel, reset, paiement, code, signature, secret ou transmission. Holds externes préservés.
+
+— ChatGPT, 12 décembre 2026.
