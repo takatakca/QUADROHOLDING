@@ -1,7 +1,7 @@
 # QUADROHOLDING — État du projet
 
 **Dernière mise à jour : 12 décembre 2026, 13 h 49, heure de Montréal — signé Taktak.** (Relève précédente : 11 décembre 2026, 00 h 54.)
-Ce dépôt est **public** : aucune donnée fiscale, aucun montant, aucun numéro de dossier ou de compte, aucune adresse personnelle, aucune pièce et aucun lien vers un dossier privé. Le détail vit dans le dossier privé Google Drive du propriétaire.
+Ce dépôt est **public**. Les nouvelles entrées de coordination sont expurgées; les pièces et informations sensibles doivent rester dans le Google Drive privé du propriétaire. La vérification de confidentialité des versions historiques n'est pas clôturée et ne doit pas être décrite comme résolue sans audit ni décision sur la visibilité du dépôt.
 
 ## Nature du dépôt
 
