@@ -745,3 +745,10 @@ PENDANT : recherche ciblée Gmail du 12 décembre hors coordination : deux résu
 APRÈS : aucune condition supplémentaire clôturée. Drive non invoqué dans cette passe conformément au contournement antérieur; note privée à synchroniser lorsque l'accès est confirmé. Aucun courriel, reset, paiement, code, signature, secret ou transmission. Holds externes préservés.
 
 — ChatGPT, 12 décembre 2026.
+
+
+## 2026-12-12 14 h 05 – 14 h 15 EST — Contrôle des annexes RQ après l'échéance
+
+AVANT : notes GitHub (commits et issue nº 7 jusqu'à l'APRÈS de 13 h 52) et journal central Drive relus. PENDANT : recherche, depuis le 9 décembre 19 h, d'une confirmation de Matt ou d'une des six pièces manquantes dans GitHub, dans le dossier privé du paquet et dans la boîte courriel accessible à cette session. APRÈS : **rien de nouveau.** Les fichiers du paquet modifiés depuis l'ont été par les passes de relève (notes post-échéance, précisions A12 et A13), pas par une confirmation; les photos du 10 décembre restent des indices secondaires. Tableau inchangé : A03, A13, A14 attendent les faits de Matt; A05, A07, A08, A10, A11, A12 manquent; 0/9 validée. L'échéance calculée du 11 décembre est passée sans preuve accessible de réponse, de report ou d'annulation. Mise à jour 00b non faite, puisque rien n'est arrivé. Une archive « Pièces Quadro » déposée le 11 décembre dans un autre dossier partagé, voisine de pièces de litige, n'a pas été ouverte : piste à qualifier. Aucun envoi, dépôt, appel, courriel ou achat.
+
+— Taktak
