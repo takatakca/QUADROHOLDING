@@ -1,11 +1,19 @@
 # QUADROHOLDING — État du projet
 
-**Dernière mise à jour : 11 décembre 2026, 00 h 54, heure de Montréal — signé Taktak.** (Précédente : 9 décembre 2026, 21 h 14.)
+**Dernière mise à jour : 12 décembre 2026, 13 h 49, heure de Montréal — signé Taktak.** (Relève précédente : 11 décembre 2026, 00 h 54.)
 Ce dépôt est **public** : aucune donnée fiscale, aucun montant, aucun numéro de dossier ou de compte, aucune adresse personnelle, aucune pièce et aucun lien vers un dossier privé. Le détail vit dans le dossier privé Google Drive du propriétaire.
 
 ## Nature du dépôt
 
 Index public et journal de coordination du dossier administratif de Quadro Holdings Ltée (18 franchises de restaurants, Montréal). **Ce n'est pas une application** : aucun site, aucune base de données, aucun déploiement. Voir [DEPLOYMENT.md](DEPLOYMENT.md).
+
+## Point actuel — 12 décembre 2026, après l'échéance calculée
+
+La demande de Revenu Québec visée par la lettre du 20 novembre comporte une échéance calculée du **11 décembre 2026**, désormais **passée**. Les recherches différentielles dans le dossier privé et la seule boîte connectée n'ont révélé ni preuve de transmission, ni report accordé, ni accusé officiel, ni nouvelle annexe validée. Cela **ne prouve ni annulation ni maintien de l'inscription** : la situation réelle doit être confirmée à partir des communications et comptes officiels. Le projet de report au 11 janvier 2027 reste une proposition, non un droit accordé.
+
+Les trois décisions du Registraire demeurent à lire; selon la publication officielle IN-531, le délai de contestation de 30 jours part de la **notification reçue** et ne se déduit pas automatiquement de la date des lettres. Garder la liste corrigée de 69 noms en préparation, sans présumer du délai individuel.
+
+À ce contrôle, les quinze actions restent ouvertes, les neuf annexes prioritaires non validées et les lots historiques acquis. Le dépôt QUADRO ne contient aucun service Coolify/DNS/Clover à déployer. Voir la [relève post-échéance du 12 décembre](../suivi/REPRISE-2026-12-12-POST-ECHEANCE.md). Aucun courriel envoyé dans la présente reprise; RESET interdit.
 
 ## État vérifié
 
